@@ -1,0 +1,1150 @@
+INFO 2025-09-21 10:18:08,863 autoreload 5816 8360 Watching for file changes with StatReloader
+INFO 2025-09-21 10:18:30,575 basehttp 5816 19880 "GET / HTTP/1.1" 200 17613
+WARNING 2025-09-21 10:18:31,988 log 5816 19880 Not Found: /favicon.ico
+WARNING 2025-09-21 10:18:31,989 basehttp 5816 19880 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2025-09-21 11:24:26,846 basehttp 5816 18296 "GET /auth/signup/ HTTP/1.1" 200 15899
+INFO 2025-09-21 11:24:37,723 basehttp 5816 18296 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2025-09-21 11:24:55,418 auth_backends 5816 18296 Failed attempt #1 for username: admin123@
+INFO 2025-09-21 11:24:56,881 basehttp 5816 18296 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:24:56,966 basehttp 5816 18296 "GET /dashboard/ HTTP/1.1" 200 58833
+INFO 2025-09-21 11:24:57,469 basehttp 5816 18296 "GET /ajax/admin/users/ HTTP/1.1" 200 436
+INFO 2025-09-21 11:24:57,523 basehttp 5816 18296 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 189
+INFO 2025-09-21 11:25:07,329 basehttp 5816 18296 "GET /dashboard/ HTTP/1.1" 200 58833
+INFO 2025-09-21 11:25:07,843 basehttp 5816 18296 "GET /ajax/admin/users/ HTTP/1.1" 200 436
+INFO 2025-09-21 11:25:07,861 basehttp 5816 18296 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 189
+INFO 2025-09-21 11:25:11,864 basehttp 5816 18296 "GET /dashboard/ HTTP/1.1" 200 58833
+INFO 2025-09-21 11:25:12,283 basehttp 5816 18296 "GET /ajax/admin/users/ HTTP/1.1" 200 436
+INFO 2025-09-21 11:25:12,315 basehttp 5816 18296 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 189
+INFO 2025-09-21 11:25:23,501 basehttp 5816 18296 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:25:23,516 basehttp 5816 18296 "GET / HTTP/1.1" 200 17613
+INFO 2025-09-21 11:25:29,896 basehttp 5816 18296 "GET /auth/signup/ HTTP/1.1" 200 15899
+INFO 2025-09-21 11:27:54,209 email_utils 5816 20228 Welcome email sent to ravikumar123@gmail.com
+INFO 2025-09-21 11:27:59,087 email_utils 5816 20228 Admin notification sent for new user registration: ravikumar123@gmail.com
+INFO 2025-09-21 11:27:59,119 basehttp 5816 20228 "POST /auth/signup/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:27:59,147 basehttp 5816 20228 "GET /auth/login/ HTTP/1.1" 200 12982
+WARNING 2025-09-21 11:28:32,026 auth_backends 5816 20228 Failed attempt #2 for username: admin123@
+INFO 2025-09-21 11:28:33,451 basehttp 5816 20228 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:28:33,496 basehttp 5816 20228 "GET /dashboard/ HTTP/1.1" 200 58833
+INFO 2025-09-21 11:28:33,991 basehttp 5816 20228 "GET /ajax/admin/users/ HTTP/1.1" 200 828
+INFO 2025-09-21 11:28:34,022 basehttp 5816 20228 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 358
+INFO 2025-09-21 11:28:53,569 email_utils 5816 20228 Activation email sent to ravikumar123@gmail.com
+INFO 2025-09-21 11:28:53,600 basehttp 5816 20228 "POST /ajax/admin/users/bulk-action/ HTTP/1.1" 200 76
+INFO 2025-09-21 11:28:55,308 basehttp 5816 20228 "GET /ajax/admin/users/ HTTP/1.1" 200 827
+INFO 2025-09-21 11:28:55,336 basehttp 5816 20228 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 357
+INFO 2025-09-21 11:29:02,478 basehttp 5816 20228 "GET /ajax/admin/users/ HTTP/1.1" 200 827
+INFO 2025-09-21 11:29:02,497 basehttp 5816 20228 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 357
+INFO 2025-09-21 11:29:07,552 basehttp 5816 20228 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:29:07,580 basehttp 5816 20228 "GET / HTTP/1.1" 200 17613
+INFO 2025-09-21 11:29:14,048 basehttp 5816 20228 "GET /auth/signup/ HTTP/1.1" 200 15899
+INFO 2025-09-21 11:31:19,079 email_utils 5816 10400 Welcome email sent to mounika123@gmail.com
+INFO 2025-09-21 11:31:25,020 email_utils 5816 10400 Admin notification sent for new user registration: mounika123@gmail.com
+INFO 2025-09-21 11:31:25,053 basehttp 5816 10400 "POST /auth/signup/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:31:25,071 basehttp 5816 10400 "GET /auth/login/ HTTP/1.1" 200 12982
+WARNING 2025-09-21 11:31:40,659 auth_backends 5816 10400 Failed attempt #3 for username: admin123@
+INFO 2025-09-21 11:31:42,069 basehttp 5816 10400 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:31:42,109 basehttp 5816 10400 "GET /dashboard/ HTTP/1.1" 200 58833
+INFO 2025-09-21 11:31:42,596 basehttp 5816 10400 "GET /ajax/admin/users/ HTTP/1.1" 200 1214
+INFO 2025-09-21 11:31:42,627 basehttp 5816 10400 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 523
+INFO 2025-09-21 11:32:01,913 email_utils 5816 10400 Activation email sent to mounika123@gmail.com
+INFO 2025-09-21 11:32:01,928 basehttp 5816 10400 "POST /ajax/admin/users/bulk-action/ HTTP/1.1" 200 76
+INFO 2025-09-21 11:32:03,420 basehttp 5816 3604 "GET /ajax/admin/users/ HTTP/1.1" 200 1213
+INFO 2025-09-21 11:32:03,446 basehttp 5816 3604 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 522
+INFO 2025-09-21 11:32:36,206 basehttp 5816 12300 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:32:36,228 basehttp 5816 12300 "GET / HTTP/1.1" 200 17613
+INFO 2025-09-21 11:32:38,537 basehttp 5816 12300 "GET /auth/signup/ HTTP/1.1" 200 15899
+INFO 2025-09-21 11:32:45,287 basehttp 5816 12300 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2025-09-21 11:33:03,707 auth_backends 5816 12300 Failed attempt #1 for username: ravi123@
+INFO 2025-09-21 11:33:05,138 basehttp 5816 12300 "POST /auth/login/ HTTP/1.1" 200 12573
+WARNING 2025-09-21 11:33:25,580 auth_backends 5816 12300 Failed attempt #2 for username: ravi123@
+INFO 2025-09-21 11:33:26,947 basehttp 5816 12300 "POST /auth/login/ HTTP/1.1" 200 12573
+WARNING 2025-09-21 11:34:10,658 auth_backends 5816 14232 Failed attempt #1 for username: admin@123
+INFO 2025-09-21 11:34:12,053 basehttp 5816 14232 "POST /auth/login/ HTTP/1.1" 200 12574
+WARNING 2025-09-21 11:34:24,057 auth_backends 5816 14232 Failed attempt #4 for username: admin123@
+INFO 2025-09-21 11:34:25,448 basehttp 5816 14232 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:34:25,485 basehttp 5816 14232 "GET /dashboard/ HTTP/1.1" 200 58833
+INFO 2025-09-21 11:34:25,960 basehttp 5816 14232 "GET /ajax/admin/users/ HTTP/1.1" 200 1213
+INFO 2025-09-21 11:34:25,987 basehttp 5816 14232 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 522
+INFO 2025-09-21 11:34:54,409 basehttp 5816 14232 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:34:54,433 basehttp 5816 14232 "GET / HTTP/1.1" 200 17613
+INFO 2025-09-21 11:34:56,915 basehttp 5816 14232 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2025-09-21 11:35:19,524 auth_backends 5816 14232 Failed attempt #1 for username: ravikumar123@
+INFO 2025-09-21 11:35:20,942 basehttp 5816 14232 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:35:20,988 basehttp 5816 14232 "GET /dashboard/ HTTP/1.1" 200 22450
+INFO 2025-09-21 11:35:34,908 basehttp 5816 14232 "GET /query/create/ HTTP/1.1" 200 22986
+INFO 2025-09-21 11:38:31,884 email_utils 5816 14232 Query confirmation sent to ravikumar123@gmail.com for query 1
+INFO 2025-09-21 11:38:36,598 email_utils 5816 14232 New query notification sent to expert mounika123@gmail.com
+INFO 2025-09-21 11:38:36,600 basehttp 5816 14232 "POST /query/create/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:38:36,648 basehttp 5816 14232 "GET /query/history/ HTTP/1.1" 200 23690
+INFO 2025-09-21 11:38:36,848 basehttp 5816 14232 "GET /media/query_images/image_116.JPG HTTP/1.1" 200 16483
+INFO 2025-09-21 11:38:55,692 basehttp 5816 14232 "GET /query/create/ HTTP/1.1" 200 22986
+INFO 2025-09-21 11:39:10,027 basehttp 5816 14232 "GET /query/history/ HTTP/1.1" 200 22933
+INFO 2025-09-21 11:39:14,891 basehttp 5816 14232 "GET /query/1/ HTTP/1.1" 200 22414
+INFO 2025-09-21 11:39:14,948 basehttp 5816 14232 "GET /media/query_images/image_116.JPG HTTP/1.1" 304 0
+INFO 2025-09-21 11:39:20,030 basehttp 5816 14232 "GET /ai/diagnose/ HTTP/1.1" 200 30633
+INFO 2025-09-21 11:39:31,515 views 5816 14232 Starting AI diagnosis for image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_116.JPG
+INFO 2025-09-21 11:39:33,578 utils 5816 14232 Analyzing image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_116.JPG
+WARNING 2025-09-21 11:39:43,590 utils 5816 14232 AI prediction timed out, using fallback analysis
+INFO 2025-09-21 11:39:43,591 utils 5816 14232 Timeout Fallback Prediction: Tomato - Bacterial Spot (confidence: 0.790)
+INFO 2025-09-21 11:39:43,591 views 5816 14232 AI diagnosis completed: Tomato - Bacterial Spot, confidence: 0.79
+INFO 2025-09-21 11:39:43,643 basehttp 5816 14232 "POST /ai/diagnose/ HTTP/1.1" 200 36458
+INFO 2025-09-21 11:39:43,764 basehttp 5816 14232 "GET /media/ai_diagnosis/image_116.JPG HTTP/1.1" 200 16483
+WARNING 2025-09-21 11:40:18,411 saving_utils 5816 23168 Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+INFO 2025-09-21 11:40:18,427 utils 5816 23168 AI model loaded successfully
+INFO 2025-09-21 11:40:23,082 utils 5816 23168 AI Prediction: Potato - Late Blight (confidence: 0.862)
+INFO 2025-09-21 11:40:28,999 basehttp 5816 14232 "GET /ai/diagnose/ HTTP/1.1" 200 30633
+INFO 2025-09-21 11:40:45,777 basehttp 5816 14232 "GET /dashboard/ HTTP/1.1" 200 23693
+INFO 2025-09-21 11:40:53,383 market_service 5816 14232 Attempting to fetch real-time market data
+INFO 2025-09-21 11:40:53,384 market_service 5816 14232 Successfully fetched 10 real-time market prices
+INFO 2025-09-21 11:40:53,393 basehttp 5816 14232 "GET /market/prices/ HTTP/1.1" 200 41719
+INFO 2025-09-21 11:40:54,033 views 5816 14232 Fetching real-time market prices via AJAX
+INFO 2025-09-21 11:40:54,034 market_service 5816 14232 Attempting to fetch real-time market data
+INFO 2025-09-21 11:40:54,035 market_service 5816 14232 Successfully fetched 10 real-time market prices
+INFO 2025-09-21 11:40:54,035 market_service 5816 14232 Attempting to fetch real-time market data
+INFO 2025-09-21 11:40:54,036 market_service 5816 14232 Successfully fetched 10 real-time market prices
+INFO 2025-09-21 11:40:54,037 views 5816 14232 Successfully fetched 10 market prices
+INFO 2025-09-21 11:40:54,038 basehttp 5816 14232 "GET /ajax/market-prices/ HTTP/1.1" 200 2530
+INFO 2025-09-21 11:41:11,233 weather_service 5816 14232 Successfully fetched weather data for coordinates (17.563648, 78.413824)
+INFO 2025-09-21 11:41:11,249 basehttp 5816 14232 "GET /ajax/weather-by-location/?lat=17.563648&lon=78.413824 HTTP/1.1" 200 320
+INFO 2025-09-21 11:41:33,746 views 5816 14232 Fetching real-time market prices via AJAX
+INFO 2025-09-21 11:41:33,747 market_service 5816 14232 Attempting to fetch real-time market data
+INFO 2025-09-21 11:41:33,748 market_service 5816 14232 Successfully fetched 10 real-time market prices
+INFO 2025-09-21 11:41:33,749 market_service 5816 14232 Attempting to fetch real-time market data
+INFO 2025-09-21 11:41:33,750 market_service 5816 14232 Successfully fetched 10 real-time market prices
+INFO 2025-09-21 11:41:33,751 views 5816 14232 Successfully fetched 10 market prices
+INFO 2025-09-21 11:41:33,752 basehttp 5816 14232 "GET /ajax/market-prices/ HTTP/1.1" 200 2527
+INFO 2025-09-21 11:41:38,516 market_service 5816 14232 Attempting to fetch real-time market data
+INFO 2025-09-21 11:41:38,518 market_service 5816 14232 Successfully fetched 10 real-time market prices
+INFO 2025-09-21 11:41:38,529 basehttp 5816 14232 "GET /market/prices/ HTTP/1.1" 200 41718
+INFO 2025-09-21 11:41:39,074 views 5816 14232 Fetching real-time market prices via AJAX
+INFO 2025-09-21 11:41:39,075 market_service 5816 14232 Attempting to fetch real-time market data
+INFO 2025-09-21 11:41:39,076 market_service 5816 14232 Successfully fetched 10 real-time market prices
+INFO 2025-09-21 11:41:39,077 market_service 5816 14232 Attempting to fetch real-time market data
+INFO 2025-09-21 11:41:39,078 market_service 5816 14232 Successfully fetched 10 real-time market prices
+INFO 2025-09-21 11:41:39,078 views 5816 14232 Successfully fetched 10 market prices
+INFO 2025-09-21 11:41:39,080 basehttp 5816 14232 "GET /ajax/market-prices/ HTTP/1.1" 200 2528
+INFO 2025-09-21 11:41:46,069 basehttp 5816 14232 "GET /inventory/ HTTP/1.1" 200 14913
+INFO 2025-09-21 11:41:48,817 basehttp 5816 14232 "GET /inventory/add/ HTTP/1.1" 200 21213
+INFO 2025-09-21 11:43:05,738 basehttp 5816 14232 "POST /inventory/add/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:43:05,772 basehttp 5816 14232 "GET /inventory/ HTTP/1.1" 200 20959
+INFO 2025-09-21 11:43:35,348 basehttp 5816 14232 "GET /notifications/ HTTP/1.1" 200 24686
+INFO 2025-09-21 11:43:58,106 basehttp 5816 14232 "GET /dashboard/ HTTP/1.1" 200 24748
+INFO 2025-09-21 11:44:04,757 market_service 5816 15248 Attempting to fetch real-time market data
+INFO 2025-09-21 11:44:04,761 market_service 5816 15248 Successfully fetched 10 real-time market prices
+INFO 2025-09-21 11:44:04,770 basehttp 5816 15248 "GET /market/prices/ HTTP/1.1" 200 41715
+INFO 2025-09-21 11:44:05,269 views 5816 15248 Fetching real-time market prices via AJAX
+INFO 2025-09-21 11:44:05,270 market_service 5816 15248 Attempting to fetch real-time market data
+INFO 2025-09-21 11:44:05,271 market_service 5816 15248 Successfully fetched 10 real-time market prices
+INFO 2025-09-21 11:44:05,271 market_service 5816 15248 Attempting to fetch real-time market data
+INFO 2025-09-21 11:44:05,272 market_service 5816 15248 Successfully fetched 10 real-time market prices
+INFO 2025-09-21 11:44:05,273 views 5816 15248 Successfully fetched 10 market prices
+INFO 2025-09-21 11:44:05,275 basehttp 5816 15248 "GET /ajax/market-prices/ HTTP/1.1" 200 2529
+INFO 2025-09-21 11:44:16,603 basehttp 5816 10788 "GET /ai/diagnose/ HTTP/1.1" 200 30633
+INFO 2025-09-21 11:44:37,933 views 5816 10788 Starting AI diagnosis for image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_116_ktQEQSA.JPG
+INFO 2025-09-21 11:44:37,934 utils 5816 10788 Analyzing image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_116_ktQEQSA.JPG
+WARNING 2025-09-21 11:44:39,840 saving_utils 5816 2604 Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+INFO 2025-09-21 11:44:39,851 utils 5816 2604 AI model loaded successfully
+INFO 2025-09-21 11:44:43,467 utils 5816 2604 AI Prediction: Potato - Late Blight (confidence: 0.862)
+INFO 2025-09-21 11:44:43,469 views 5816 10788 AI diagnosis completed: Potato - Late Blight, confidence: 0.8615236878395081
+INFO 2025-09-21 11:44:43,504 basehttp 5816 10788 "POST /ai/diagnose/ HTTP/1.1" 200 36461
+INFO 2025-09-21 11:44:43,567 basehttp 5816 10788 "GET /media/ai_diagnosis/image_116_ktQEQSA.JPG HTTP/1.1" 200 16483
+INFO 2025-09-21 11:45:00,169 basehttp 5816 10788 "GET /query/create/ HTTP/1.1" 200 22986
+INFO 2025-09-21 11:45:06,215 basehttp 5816 10788 "GET /dashboard/ HTTP/1.1" 200 24748
+INFO 2025-09-21 11:45:33,457 basehttp 5816 10788 "GET /query/history/ HTTP/1.1" 200 22933
+INFO 2025-09-21 11:45:33,525 basehttp 5816 10788 "GET /media/query_images/image_116.JPG HTTP/1.1" 304 0
+INFO 2025-09-21 11:45:42,575 basehttp 5816 10788 "GET /ai/diagnose/ HTTP/1.1" 200 30633
+INFO 2025-09-21 11:45:43,714 basehttp 5816 10788 "GET /query/create/ HTTP/1.1" 200 22986
+INFO 2025-09-21 11:45:45,070 basehttp 5816 10788 "GET /dashboard/ HTTP/1.1" 200 24748
+INFO 2025-09-21 11:45:52,232 basehttp 5816 10788 "GET /inventory/ HTTP/1.1" 200 20211
+INFO 2025-09-21 11:46:09,769 market_service 5816 10788 Attempting to fetch real-time market data
+INFO 2025-09-21 11:46:09,771 market_service 5816 10788 Successfully fetched 10 real-time market prices
+INFO 2025-09-21 11:46:09,781 basehttp 5816 10788 "GET /market/prices/ HTTP/1.1" 200 41729
+INFO 2025-09-21 11:46:10,334 views 5816 10788 Fetching real-time market prices via AJAX
+INFO 2025-09-21 11:46:10,335 market_service 5816 10788 Attempting to fetch real-time market data
+INFO 2025-09-21 11:46:10,336 market_service 5816 10788 Successfully fetched 10 real-time market prices
+INFO 2025-09-21 11:46:10,336 market_service 5816 10788 Attempting to fetch real-time market data
+INFO 2025-09-21 11:46:10,337 market_service 5816 10788 Successfully fetched 10 real-time market prices
+INFO 2025-09-21 11:46:10,338 views 5816 10788 Successfully fetched 10 market prices
+INFO 2025-09-21 11:46:10,340 basehttp 5816 10788 "GET /ajax/market-prices/ HTTP/1.1" 200 2531
+INFO 2025-09-21 11:46:43,145 basehttp 5816 10788 "GET /ai/diagnose/ HTTP/1.1" 200 30633
+INFO 2025-09-21 11:46:49,261 basehttp 5816 10788 "GET /library/ HTTP/1.1" 200 44975
+INFO 2025-09-21 11:47:21,481 basehttp 5816 10788 "GET /library/Sugarcane/ HTTP/1.1" 200 25364
+INFO 2025-09-21 11:47:26,273 basehttp 5816 10788 "GET /library/ HTTP/1.1" 200 44975
+INFO 2025-09-21 11:47:50,926 basehttp 5816 10788 "GET /query/create/ HTTP/1.1" 200 22986
+INFO 2025-09-21 11:47:54,087 basehttp 5816 10788 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:47:54,107 basehttp 5816 10788 "GET / HTTP/1.1" 200 17613
+INFO 2025-09-21 11:47:56,553 basehttp 5816 10788 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2025-09-21 11:48:27,226 auth_backends 5816 10788 Failed attempt #1 for username: mounika123@
+INFO 2025-09-21 11:48:28,615 basehttp 5816 10788 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:48:28,675 basehttp 5816 10788 "GET /dashboard/ HTTP/1.1" 200 61392
+INFO 2025-09-21 11:48:44,142 basehttp 5816 10788 "GET /expert/pending/?urgent=true HTTP/1.1" 200 28717
+INFO 2025-09-21 11:48:44,216 basehttp 5816 10788 "GET /media/query_images/image_116.JPG HTTP/1.1" 304 0
+INFO 2025-09-21 11:48:51,372 basehttp 5816 10788 "GET /expert/provide/1/ HTTP/1.1" 200 33081
+INFO 2025-09-21 11:51:06,053 basehttp 5816 10788 "POST /expert/provide/1/ HTTP/1.1" 200 33081
+INFO 2025-09-21 11:51:06,136 basehttp 5816 10788 "GET /media/query_images/image_116.JPG HTTP/1.1" 304 0
+INFO 2025-09-21 11:51:18,220 basehttp 5816 10788 "GET /expert/pending/ HTTP/1.1" 200 28717
+INFO 2025-09-21 11:52:23,542 basehttp 5816 10788 "GET /expert/provide/1/ HTTP/1.1" 200 33081
+INFO 2025-09-21 11:52:26,812 basehttp 5816 10788 "GET /dashboard/ HTTP/1.1" 200 61392
+INFO 2025-09-21 11:53:06,609 basehttp 5816 10788 "GET /dashboard/ HTTP/1.1" 200 61392
+WARNING 2025-09-21 11:53:32,457 log 5816 10788 Not Found: /query/1/advice/
+WARNING 2025-09-21 11:53:32,458 basehttp 5816 10788 "GET /query/1/advice/ HTTP/1.1" 404 7861
+INFO 2025-09-21 11:53:42,005 basehttp 5816 20536 "GET /expert/pending/ HTTP/1.1" 200 28717
+INFO 2025-09-21 11:53:42,071 basehttp 5816 20536 "GET /media/query_images/image_116.JPG HTTP/1.1" 304 0
+INFO 2025-09-21 11:53:56,172 basehttp 5816 20536 "GET /expert/provide/1/ HTTP/1.1" 200 33081
+INFO 2025-09-21 11:54:59,645 basehttp 5816 20536 "GET /expert/my-advice/ HTTP/1.1" 200 17567
+INFO 2025-09-21 11:55:04,437 basehttp 5816 20536 "GET /expert/pending/ HTTP/1.1" 200 28717
+INFO 2025-09-21 11:55:15,210 basehttp 5816 20536 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:55:15,225 basehttp 5816 20536 "GET / HTTP/1.1" 200 17613
+INFO 2025-09-21 11:55:17,556 basehttp 5816 20536 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2025-09-21 11:55:40,156 auth_backends 5816 20536 Failed attempt #1 for username: ravikumar123@
+INFO 2025-09-21 11:55:41,642 basehttp 5816 20536 "POST /auth/login/ HTTP/1.1" 200 12578
+WARNING 2025-09-21 11:55:56,119 auth_backends 5816 20536 Failed attempt #2 for username: ravikumar123@
+INFO 2025-09-21 11:55:57,518 basehttp 5816 20536 "POST /auth/login/ HTTP/1.1" 200 12578
+WARNING 2025-09-21 11:56:30,143 auth_backends 5816 20536 Failed attempt #1 for username: ravikumar123@gmail.com
+WARNING 2025-09-21 11:56:30,143 auth_backends 5816 20536 Failed login attempt for user: ravikumar123@gmail.com
+INFO 2025-09-21 11:56:31,447 basehttp 5816 20536 "POST /auth/login/ HTTP/1.1" 200 12587
+WARNING 2025-09-21 11:56:55,791 auth_backends 5816 20536 Failed attempt #3 for username: ravikumar123@
+INFO 2025-09-21 11:56:57,184 basehttp 5816 20536 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:56:57,501 basehttp 5816 20536 "GET /dashboard/ HTTP/1.1" 200 24748
+INFO 2025-09-21 11:57:13,675 basehttp 5816 20536 "GET /query/create/ HTTP/1.1" 200 22986
+INFO 2025-09-21 11:57:30,613 basehttp 5816 20536 "GET /query/history/ HTTP/1.1" 200 22933
+INFO 2025-09-21 11:57:30,690 basehttp 5816 20536 "GET /media/query_images/image_116.JPG HTTP/1.1" 304 0
+INFO 2025-09-21 11:57:34,708 basehttp 5816 20536 "GET /query/1/ HTTP/1.1" 200 22414
+INFO 2025-09-21 11:57:48,920 basehttp 5816 20536 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:57:48,947 basehttp 5816 20536 "GET / HTTP/1.1" 200 17613
+INFO 2025-09-21 11:57:51,228 basehttp 5816 20536 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2025-09-21 11:58:10,152 auth_backends 5816 20536 Failed attempt #1 for username: mounika@123
+INFO 2025-09-21 11:58:11,508 basehttp 5816 20536 "POST /auth/login/ HTTP/1.1" 200 12576
+WARNING 2025-09-21 11:58:25,421 auth_backends 5816 20536 Failed attempt #1 for username: mounika123@
+INFO 2025-09-21 11:58:26,838 basehttp 5816 20536 "POST /auth/login/ HTTP/1.1" 200 12576
+WARNING 2025-09-21 11:58:52,598 auth_backends 5816 20536 Failed attempt #2 for username: mounika123@
+INFO 2025-09-21 11:58:54,035 basehttp 5816 20536 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-09-21 11:58:54,075 basehttp 5816 20536 "GET /dashboard/ HTTP/1.1" 200 61392
+INFO 2025-09-21 11:59:04,765 basehttp 5816 20536 "GET /expert/pending/ HTTP/1.1" 200 28712
+INFO 2025-09-21 11:59:14,765 basehttp 5816 20536 "GET /expert/provide/1/ HTTP/1.1" 200 33081
+INFO 2025-09-21 12:00:17,858 basehttp 5816 20536 "POST /expert/provide/1/ HTTP/1.1" 200 33081
+INFO 2025-09-21 12:00:17,935 basehttp 5816 20536 "GET /media/query_images/image_116.JPG HTTP/1.1" 304 0
+INFO 2025-09-21 12:01:26,409 basehttp 5816 20536 "POST /expert/provide/1/ HTTP/1.1" 200 33081
+INFO 2025-09-21 12:01:32,720 basehttp 5816 20536 "GET /expert/pending/ HTTP/1.1" 200 28712
+WARNING 2025-09-21 12:01:51,135 log 5816 20536 Not Found: /expert/mark-urgent/1/
+WARNING 2025-09-21 12:01:51,137 basehttp 5816 20536 "POST /expert/mark-urgent/1/ HTTP/1.1" 404 8666
+WARNING 2025-09-21 12:01:56,653 log 5816 20536 Not Found: /expert/mark-urgent/1/
+WARNING 2025-09-21 12:01:56,673 basehttp 5816 20536 "POST /expert/mark-urgent/1/ HTTP/1.1" 404 8666
+WARNING 2025-09-21 12:01:58,919 log 5816 20536 Not Found: /expert/watch/1/
+WARNING 2025-09-21 12:01:58,921 basehttp 5816 20536 "POST /expert/watch/1/ HTTP/1.1" 404 8648
+WARNING 2025-09-21 12:02:00,158 log 5816 20536 Not Found: /expert/watch/1/
+WARNING 2025-09-21 12:02:00,159 basehttp 5816 20536 "POST /expert/watch/1/ HTTP/1.1" 404 8648
+WARNING 2025-09-21 12:02:00,367 log 5816 20536 Not Found: /expert/watch/1/
+WARNING 2025-09-21 12:02:00,368 basehttp 5816 20536 "POST /expert/watch/1/ HTTP/1.1" 404 8648
+WARNING 2025-09-21 12:02:01,247 log 5816 20536 Not Found: /expert/watch/1/
+WARNING 2025-09-21 12:02:01,248 basehttp 5816 20536 "POST /expert/watch/1/ HTTP/1.1" 404 8648
+INFO 2025-09-21 12:02:41,033 basehttp 5816 20536 "GET /expert/provide/1/ HTTP/1.1" 200 33081
+INFO 2025-09-21 12:02:41,110 basehttp 5816 20536 "GET /media/query_images/image_116.JPG HTTP/1.1" 304 0
+INFO 2025-09-21 12:05:24,697 basehttp 5816 20536 "POST /expert/provide/1/ HTTP/1.1" 200 33081
+INFO 2025-09-21 12:05:25,708 basehttp 5816 20536 "POST /expert/provide/1/ HTTP/1.1" 200 33081
+INFO 2025-09-21 12:05:25,845 basehttp 5816 20536 "POST /expert/provide/1/ HTTP/1.1" 200 33081
+INFO 2025-09-21 12:05:26,064 basehttp 5816 20536 "POST /expert/provide/1/ HTTP/1.1" 200 33081
+INFO 2025-09-21 12:05:46,963 basehttp 5816 20536 "POST /expert/provide/1/ HTTP/1.1" 200 33081
+INFO 2025-09-21 12:05:47,048 basehttp 5816 20536 "GET /media/query_images/image_116.JPG HTTP/1.1" 304 0
+INFO 2025-09-21 12:05:55,406 basehttp 5816 20536 "GET /expert/provide/1/ HTTP/1.1" 200 33081
+INFO 2025-09-21 12:06:04,916 basehttp 5816 20536 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-09-21 12:06:04,928 basehttp 5816 20536 "GET / HTTP/1.1" 200 17613
+INFO 2025-09-21 12:06:43,746 basehttp 5816 11588 "GET / HTTP/1.1" 200 17613
+WARNING 2025-09-21 12:06:45,298 log 5816 13776 Not Found: /favicon.ico
+WARNING 2025-09-21 12:06:45,299 basehttp 5816 13776 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2025-09-21 14:19:44,555 autoreload 9248 5956 Watching for file changes with StatReloader
+INFO 2025-09-21 14:20:13,369 basehttp 9248 15208 "GET / HTTP/1.1" 200 17613
+WARNING 2025-09-21 14:20:14,450 log 9248 15208 Not Found: /favicon.ico
+WARNING 2025-09-21 14:20:14,451 basehttp 9248 15208 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2025-09-21 14:21:17,604 basehttp 9248 15208 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2025-09-21 14:22:26,767 auth_backends 9248 18052 Failed attempt #1 for username: admin123@
+INFO 2025-09-21 14:22:27,654 basehttp 9248 18052 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-09-21 14:22:27,779 basehttp 9248 18052 "GET /dashboard/ HTTP/1.1" 200 58833
+INFO 2025-09-21 14:22:28,146 basehttp 9248 18052 "GET /ajax/admin/users/ HTTP/1.1" 200 1273
+INFO 2025-09-21 14:22:28,211 basehttp 9248 18052 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 522
+WARNING 2025-09-21 14:26:00,061 log 9248 19308 Not Found: /test_email/
+WARNING 2025-09-21 14:26:00,063 basehttp 9248 19308 "GET /test_email/ HTTP/1.1" 404 7084
+INFO 2025-09-21 14:30:31,971 basehttp 9248 14680 "GET / HTTP/1.1" 200 21177
+INFO 2025-09-21 14:32:04,677 basehttp 9248 14680 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-09-21 14:32:04,688 basehttp 9248 14680 "GET / HTTP/1.1" 200 17613
+INFO 2025-09-21 14:32:16,890 basehttp 9248 14680 "GET /auth/login/ HTTP/1.1" 200 12175
+INFO 2025-10-07 22:23:31,837 autoreload 16112 1880 Watching for file changes with StatReloader
+INFO 2025-10-07 22:23:50,967 basehttp 16112 12740 "GET / HTTP/1.1" 200 17613
+WARNING 2025-10-07 22:23:53,398 log 16112 476 Not Found: /favicon.ico
+WARNING 2025-10-07 22:23:53,400 basehttp 16112 476 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2025-10-07 22:24:35,118 basehttp 16112 20516 "GET /auth/login/ HTTP/1.1" 200 12175
+INFO 2025-10-07 22:25:29,625 auth_backends 16112 20516 Successful login for user: admin123@gmail.com
+INFO 2025-10-07 22:25:29,639 basehttp 16112 20516 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-10-07 22:25:29,828 basehttp 16112 20516 "GET /dashboard/ HTTP/1.1" 200 58833
+INFO 2025-10-07 22:25:30,464 basehttp 16112 20516 "GET /ajax/admin/users/ HTTP/1.1" 200 1273
+INFO 2025-10-07 22:25:30,533 basehttp 16112 20516 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 30
+INFO 2025-10-07 22:28:24,234 basehttp 16112 17968 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-10-07 22:28:24,249 basehttp 16112 17968 "GET / HTTP/1.1" 200 17613
+INFO 2025-10-07 22:28:32,142 basehttp 16112 17968 "GET /auth/login/ HTTP/1.1" 200 12175
+INFO 2025-10-07 22:30:04,580 auth_backends 16112 17968 Successful login for user: ravikumar123@gmail.com
+INFO 2025-10-07 22:30:04,593 basehttp 16112 17968 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-10-07 22:30:04,931 basehttp 16112 17968 "GET /dashboard/ HTTP/1.1" 200 25228
+INFO 2025-10-07 22:30:18,543 market_service 16112 17968 Attempting to fetch real-time market data
+INFO 2025-10-07 22:30:18,544 market_service 16112 17968 Successfully fetched 10 real-time market prices
+INFO 2025-10-07 22:30:18,664 basehttp 16112 17968 "GET /market/prices/ HTTP/1.1" 200 41719
+INFO 2025-10-07 22:30:19,186 views 16112 17968 Fetching real-time market prices via AJAX
+INFO 2025-10-07 22:30:19,187 market_service 16112 17968 Attempting to fetch real-time market data
+INFO 2025-10-07 22:30:19,188 market_service 16112 17968 Successfully fetched 10 real-time market prices
+INFO 2025-10-07 22:30:19,189 market_service 16112 17968 Attempting to fetch real-time market data
+INFO 2025-10-07 22:30:19,190 market_service 16112 17968 Successfully fetched 10 real-time market prices
+INFO 2025-10-07 22:30:19,190 views 16112 17968 Successfully fetched 10 market prices
+INFO 2025-10-07 22:30:19,192 basehttp 16112 17968 "GET /ajax/market-prices/ HTTP/1.1" 200 2533
+INFO 2025-10-07 22:30:26,659 basehttp 16112 17968 "GET /inventory/ HTTP/1.1" 200 20211
+INFO 2025-10-07 22:30:39,935 market_service 16112 17968 Attempting to fetch real-time market data
+INFO 2025-10-07 22:30:39,936 market_service 16112 17968 Successfully fetched 10 real-time market prices
+INFO 2025-10-07 22:30:39,943 basehttp 16112 17968 "GET /market/prices/ HTTP/1.1" 200 41688
+INFO 2025-10-07 22:30:40,479 views 16112 17968 Fetching real-time market prices via AJAX
+INFO 2025-10-07 22:30:40,480 market_service 16112 17968 Attempting to fetch real-time market data
+INFO 2025-10-07 22:30:40,481 market_service 16112 17968 Successfully fetched 10 real-time market prices
+INFO 2025-10-07 22:30:40,481 market_service 16112 17968 Attempting to fetch real-time market data
+INFO 2025-10-07 22:30:40,482 market_service 16112 17968 Successfully fetched 10 real-time market prices
+INFO 2025-10-07 22:30:40,483 views 16112 17968 Successfully fetched 10 market prices
+INFO 2025-10-07 22:30:40,484 basehttp 16112 17968 "GET /ajax/market-prices/ HTTP/1.1" 200 2528
+INFO 2025-10-07 22:30:55,538 basehttp 16112 17968 "GET /ai/diagnose/ HTTP/1.1" 200 30633
+INFO 2025-10-07 22:31:00,939 basehttp 16112 17968 "GET /library/ HTTP/1.1" 200 44975
+INFO 2025-10-07 22:33:52,226 basehttp 16112 17968 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-10-07 22:33:52,237 basehttp 16112 17968 "GET / HTTP/1.1" 200 17613
+INFO 2025-10-08 13:36:04,909 autoreload 18896 10444 Watching for file changes with StatReloader
+INFO 2025-10-08 13:36:11,178 basehttp 18896 22004 "GET / HTTP/1.1" 200 17613
+WARNING 2025-10-08 13:36:14,541 log 18896 22524 Not Found: /favicon.ico
+WARNING 2025-10-08 13:36:14,542 basehttp 18896 22524 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2025-10-08 13:36:53,302 basehttp 18896 23328 "GET /auth/login/ HTTP/1.1" 200 12175
+INFO 2025-10-08 13:37:19,085 auth_backends 18896 23328 Successful login for user: admin123@gmail.com
+INFO 2025-10-08 13:37:19,102 basehttp 18896 23328 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-10-08 13:37:19,281 basehttp 18896 23328 "GET /dashboard/ HTTP/1.1" 200 58833
+INFO 2025-10-08 13:37:19,834 basehttp 18896 23328 "GET /ajax/admin/users/ HTTP/1.1" 200 1273
+INFO 2025-10-08 13:37:19,898 basehttp 18896 23328 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 30
+INFO 2025-10-08 21:40:52,228 autoreload 10440 1996 Watching for file changes with StatReloader
+INFO 2025-10-08 21:41:00,295 basehttp 10440 19924 "GET / HTTP/1.1" 200 17613
+WARNING 2025-10-08 21:41:02,172 log 10440 23264 Not Found: /favicon.ico
+WARNING 2025-10-08 21:41:02,173 basehttp 10440 23264 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2025-10-08 21:41:08,858 basehttp 10440 23468 "GET /auth/signup/ HTTP/1.1" 200 15899
+INFO 2025-10-08 21:50:30,001 basehttp 10440 17988 "POST /auth/signup/ HTTP/1.1" 200 16259
+INFO 2025-10-08 21:51:08,061 basehttp 10440 17988 "POST /auth/signup/ HTTP/1.1" 200 16259
+INFO 2025-10-08 21:51:46,831 email_utils 10440 17988 Welcome email sent to aarav@123gmail.com
+INFO 2025-10-08 21:51:53,078 email_utils 10440 17988 Admin notification sent for new user registration: aarav@123gmail.com
+INFO 2025-10-08 21:51:53,093 basehttp 10440 17988 "POST /auth/signup/ HTTP/1.1" 302 0
+INFO 2025-10-08 21:51:53,159 basehttp 10440 17988 "GET /auth/login/ HTTP/1.1" 200 12982
+INFO 2025-10-08 21:53:18,739 basehttp 10440 17988 "GET / HTTP/1.1" 200 17613
+INFO 2025-10-08 21:54:26,721 basehttp 10440 17988 "GET /auth/signup/ HTTP/1.1" 200 15899
+INFO 2025-10-08 21:57:59,678 email_utils 10440 17988 Welcome email sent to priya@123gmail.com
+INFO 2025-10-08 21:58:03,776 email_utils 10440 17988 Admin notification sent for new user registration: priya@123gmail.com
+INFO 2025-10-08 21:58:03,805 basehttp 10440 17988 "POST /auth/signup/ HTTP/1.1" 302 0
+INFO 2025-10-08 21:58:03,823 basehttp 10440 17988 "GET /auth/login/ HTTP/1.1" 200 12982
+INFO 2025-10-08 21:58:36,043 basehttp 10440 17988 "GET /auth/login/ HTTP/1.1" 200 12175
+INFO 2025-10-08 21:58:45,782 basehttp 10440 17988 "GET / HTTP/1.1" 200 17613
+WARNING 2025-10-08 21:59:18,077 auth_backends 10440 17988 Failed attempt #1 for username: admin@123gmail.com
+INFO 2025-10-08 21:59:19,433 basehttp 10440 17988 "POST /auth/login/ HTTP/1.1" 200 12583
+INFO 2025-10-08 22:00:12,601 auth_backends 10440 17988 Successful login for user: admin123@gmail.com
+INFO 2025-10-08 22:00:12,613 basehttp 10440 17988 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-10-08 22:00:12,792 basehttp 10440 17988 "GET /dashboard/ HTTP/1.1" 200 58833
+INFO 2025-10-08 22:00:13,174 basehttp 10440 17988 "GET /ajax/admin/users/ HTTP/1.1" 200 2044
+INFO 2025-10-08 22:00:13,239 basehttp 10440 17988 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 361
+INFO 2025-10-08 22:01:06,462 email_utils 10440 17988 Activation email sent to aarav@123gmail.com
+INFO 2025-10-08 22:01:08,903 basehttp 10440 2356 "POST /ajax/admin/users/bulk-action/ HTTP/1.1" 200 76
+INFO 2025-10-08 22:01:10,537 basehttp 10440 2356 "GET /ajax/admin/users/ HTTP/1.1" 200 2042
+INFO 2025-10-08 22:01:10,570 basehttp 10440 2356 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 359
+INFO 2025-10-08 22:01:11,581 email_utils 10440 17988 Activation email sent to priya@123gmail.com
+INFO 2025-10-08 22:01:11,613 basehttp 10440 17988 "POST /ajax/admin/users/bulk-action/ HTTP/1.1" 200 75
+INFO 2025-10-08 22:01:14,352 basehttp 10440 17988 "GET /ajax/admin/users/ HTTP/1.1" 200 2042
+INFO 2025-10-08 22:01:14,374 basehttp 10440 17988 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 359
+INFO 2025-10-08 22:01:43,259 basehttp 10440 17988 "GET /ajax/admin/users/ HTTP/1.1" 200 2042
+INFO 2025-10-08 22:01:43,288 basehttp 10440 17988 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 359
+INFO 2025-10-08 22:02:12,823 basehttp 10440 17988 "GET /admin/ HTTP/1.1" 200 8171
+INFO 2025-10-08 22:02:13,395 basehttp 10440 2356 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2929
+INFO 2025-10-08 22:02:13,413 basehttp 10440 21056 "GET /static/admin/css/responsive.css HTTP/1.1" 200 18559
+INFO 2025-10-08 22:02:13,417 basehttp 10440 17988 "GET /static/admin/css/base.css HTTP/1.1" 200 21310
+INFO 2025-10-08 22:02:13,423 basehttp 10440 6292 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2694
+INFO 2025-10-08 22:02:13,430 basehttp 10440 21576 "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2025-10-08 22:02:13,454 basehttp 10440 14344 "GET /static/admin/js/theme.js HTTP/1.1" 200 1943
+INFO 2025-10-08 22:02:13,463 basehttp 10440 2356 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+INFO 2025-10-08 22:02:13,467 basehttp 10440 6292 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2025-10-08 22:02:13,472 basehttp 10440 21576 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2025-10-08 22:02:49,869 basehttp 10440 21576 "GET /dashboard/ HTTP/1.1" 200 58833
+INFO 2025-10-08 22:02:50,264 basehttp 10440 21576 "GET /ajax/admin/users/ HTTP/1.1" 200 2042
+INFO 2025-10-08 22:02:50,292 basehttp 10440 21576 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 359
+INFO 2025-10-08 22:03:40,224 basehttp 10440 21576 "GET /auth/signup/ HTTP/1.1" 200 21009
+INFO 2025-10-08 22:07:40,619 email_utils 10440 21576 Welcome email sent to rohan@123gamil.com
+INFO 2025-10-08 22:07:46,477 email_utils 10440 21576 Admin notification sent for new user registration: rohan@123gamil.com
+INFO 2025-10-08 22:07:46,492 basehttp 10440 21576 "POST /auth/signup/ HTTP/1.1" 302 0
+INFO 2025-10-08 22:07:46,520 basehttp 10440 21576 "GET /auth/login/ HTTP/1.1" 200 18092
+INFO 2025-10-08 22:08:14,071 basehttp 10440 21576 "GET /ajax/admin/users/ HTTP/1.1" 200 2427
+INFO 2025-10-08 22:08:14,093 basehttp 10440 21576 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 525
+INFO 2025-10-08 22:08:32,015 email_utils 10440 21576 Activation email sent to rohan@123gamil.com
+INFO 2025-10-08 22:08:32,048 basehttp 10440 21576 "POST /ajax/admin/users/bulk-action/ HTTP/1.1" 200 76
+INFO 2025-10-08 22:08:33,721 basehttp 10440 21576 "GET /ajax/admin/users/ HTTP/1.1" 200 2426
+INFO 2025-10-08 22:08:33,756 basehttp 10440 21576 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 524
+INFO 2025-10-08 22:10:25,419 basehttp 10440 21576 "GET /auth/login/ HTTP/1.1" 200 17285
+INFO 2025-10-08 22:10:30,867 basehttp 10440 21576 "GET /auth/signup/ HTTP/1.1" 200 21009
+INFO 2025-10-08 22:10:48,624 basehttp 10440 21576 "GET /auth/signup/ HTTP/1.1" 200 21009
+INFO 2025-10-08 22:11:08,233 basehttp 10440 21644 "GET /auth/signup/ HTTP/1.1" 200 21009
+INFO 2025-10-08 22:11:18,761 basehttp 10440 21644 "GET /auth/signup/ HTTP/1.1" 200 21009
+INFO 2025-10-08 22:12:37,936 basehttp 10440 21644 "GET /auth/signup/ HTTP/1.1" 200 21009
+INFO 2025-10-08 22:15:23,014 email_utils 10440 21644 Welcome email sent to kavya@123gmail.com
+INFO 2025-10-08 22:15:27,733 email_utils 10440 21644 Admin notification sent for new user registration: kavya@123gmail.com
+INFO 2025-10-08 22:15:27,748 basehttp 10440 21644 "POST /auth/signup/ HTTP/1.1" 302 0
+INFO 2025-10-08 22:15:27,777 basehttp 10440 21644 "GET /auth/login/ HTTP/1.1" 200 18092
+INFO 2025-10-08 22:20:30,576 email_utils 10440 21644 Welcome email sent to arjun@123gmail.com
+INFO 2025-10-08 22:20:36,925 email_utils 10440 21644 Admin notification sent for new user registration: arjun@123gmail.com
+INFO 2025-10-08 22:20:36,957 basehttp 10440 21644 "POST /auth/signup/ HTTP/1.1" 302 0
+INFO 2025-10-08 22:20:36,980 basehttp 10440 21644 "GET /auth/login/ HTTP/1.1" 200 18092
+INFO 2025-10-08 22:23:34,081 email_utils 10440 21644 Welcome email sent to sneha@123gmail.com
+INFO 2025-10-08 22:23:38,280 email_utils 10440 21644 Admin notification sent for new user registration: sneha@123gmail.com
+INFO 2025-10-08 22:23:38,296 basehttp 10440 21644 "POST /auth/signup/ HTTP/1.1" 302 0
+INFO 2025-10-08 22:23:38,323 basehttp 10440 21644 "GET /auth/login/ HTTP/1.1" 200 18092
+INFO 2025-10-08 22:24:01,631 basehttp 10440 21644 "GET /ajax/admin/users/ HTTP/1.1" 200 3579
+INFO 2025-10-08 22:24:01,652 basehttp 10440 21644 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1020
+INFO 2025-10-08 22:24:04,876 basehttp 10440 21644 "GET /ajax/admin/users/ HTTP/1.1" 200 3579
+INFO 2025-10-08 22:24:04,899 basehttp 10440 21644 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1020
+INFO 2025-10-08 22:25:34,098 email_utils 10440 21644 Activation email sent to kavya@123gmail.com
+INFO 2025-10-08 22:25:39,013 email_utils 10440 21644 Activation email sent to arjun@123gmail.com
+INFO 2025-10-08 22:25:41,981 email_utils 10440 20772 Activation email sent to sneha@123gmail.com
+INFO 2025-10-08 22:25:42,013 basehttp 10440 20772 "POST /ajax/admin/users/bulk-action/ HTTP/1.1" 200 76
+INFO 2025-10-08 22:25:43,416 email_utils 10440 21644 Activation email sent to sneha@123gmail.com
+INFO 2025-10-08 22:25:43,449 basehttp 10440 21644 "POST /ajax/admin/users/bulk-action/ HTTP/1.1" 200 76
+INFO 2025-10-08 22:25:44,966 basehttp 10440 21644 "POST /ajax/admin/users/bulk-action/ HTTP/1.1" 200 75
+INFO 2025-10-08 22:25:47,029 basehttp 10440 21644 "GET /ajax/admin/users/ HTTP/1.1" 200 3576
+INFO 2025-10-08 22:25:50,602 basehttp 10440 21644 "GET /ajax/admin/users/ HTTP/1.1" 200 3576
+INFO 2025-10-08 22:25:51,669 basehttp 10440 21644 "GET /ajax/admin/users/ HTTP/1.1" 200 3576
+INFO 2025-10-08 22:25:51,684 basehttp 10440 21644 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1017
+INFO 2025-10-08 22:25:51,700 basehttp 10440 21644 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1017
+INFO 2025-10-08 22:25:51,711 basehttp 10440 20772 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1017
+INFO 2025-10-08 22:26:04,464 basehttp 10440 20772 "GET /ajax/admin/users/ HTTP/1.1" 200 3576
+INFO 2025-10-08 22:26:04,489 basehttp 10440 20772 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1017
+INFO 2025-10-08 22:26:05,749 basehttp 10440 20772 "GET /ajax/admin/users/ HTTP/1.1" 200 3576
+INFO 2025-10-08 22:26:05,771 basehttp 10440 20772 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1017
+INFO 2025-10-08 22:27:34,534 basehttp 10440 20772 "GET /ajax/admin/report/ HTTP/1.1" 200 879
+INFO 2025-10-08 22:28:08,427 basehttp 10440 20772 "GET /dashboard/ HTTP/1.1" 200 58833
+INFO 2025-10-08 22:28:08,962 basehttp 10440 20772 "GET /ajax/admin/users/ HTTP/1.1" 200 3576
+INFO 2025-10-08 22:28:08,994 basehttp 10440 20772 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1017
+INFO 2025-10-08 22:30:43,354 email_utils 10440 20772 Welcome email sent to aditya@123gmail.com
+INFO 2025-10-08 22:30:48,681 email_utils 10440 20772 Admin notification sent for new user registration: aditya@123gmail.com
+INFO 2025-10-08 22:30:48,714 basehttp 10440 20772 "POST /auth/signup/ HTTP/1.1" 302 0
+INFO 2025-10-08 22:30:48,740 basehttp 10440 20772 "GET /auth/login/ HTTP/1.1" 200 18092
+INFO 2025-10-08 22:31:55,750 basehttp 10440 20772 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2025-10-08 22:31:56,113 basehttp 10440 20772 "GET /ajax/admin/users/ HTTP/1.1" 200 3963
+INFO 2025-10-08 22:31:56,135 basehttp 10440 20772 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1184
+INFO 2025-10-08 22:33:42,355 email_utils 10440 20772 Welcome email sent to rahul@123gmail.com
+INFO 2025-10-08 22:33:46,963 email_utils 10440 20772 Admin notification sent for new user registration: rahul@123gmail.com
+INFO 2025-10-08 22:33:46,996 basehttp 10440 20772 "POST /auth/signup/ HTTP/1.1" 302 0
+INFO 2025-10-08 22:33:47,024 basehttp 10440 20772 "GET /auth/login/ HTTP/1.1" 200 18092
+INFO 2025-10-08 22:33:56,092 basehttp 10440 20772 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2025-10-08 22:33:56,435 basehttp 10440 20772 "GET /ajax/admin/users/ HTTP/1.1" 200 4350
+INFO 2025-10-08 22:33:56,460 basehttp 10440 20772 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:34:14,583 basehttp 10440 20772 "GET /ajax/admin/users/ HTTP/1.1" 200 4350
+INFO 2025-10-08 22:34:14,611 basehttp 10440 20772 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:34:43,358 basehttp 10440 20772 "GET /ajax/admin/users/ HTTP/1.1" 200 4350
+INFO 2025-10-08 22:34:43,378 basehttp 10440 20772 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:35:10,313 basehttp 10440 20772 "GET /admin/ HTTP/1.1" 200 8171
+WARNING 2025-10-08 22:37:03,019 auth_backends 10440 20772 Failed attempt #1 for username: ravikumar@123
+INFO 2025-10-08 22:37:04,432 basehttp 10440 20772 "POST /auth/login/ HTTP/1.1" 200 17688
+WARNING 2025-10-08 22:37:34,592 auth_backends 10440 20772 Failed attempt #1 for username: ravikumar123@gmai.com
+INFO 2025-10-08 22:37:35,967 basehttp 10440 20772 "POST /auth/login/ HTTP/1.1" 200 17696
+WARNING 2025-10-08 22:38:29,726 auth_backends 10440 20772 Failed attempt #1 for username: ravikumar123@
+INFO 2025-10-08 22:38:31,176 basehttp 10440 20772 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-10-08 22:38:31,354 basehttp 10440 20772 "GET /dashboard/ HTTP/1.1" 200 25473
+INFO 2025-10-08 22:38:40,667 basehttp 10440 20772 "GET /dashboard/ HTTP/1.1" 200 25473
+INFO 2025-10-08 22:38:54,911 basehttp 10440 20772 "GET /query/create/ HTTP/1.1" 200 22986
+INFO 2025-10-08 22:39:04,387 basehttp 10440 20772 "GET /auth/login/ HTTP/1.1" 200 19037
+WARNING 2025-10-08 22:39:31,671 auth_backends 10440 20772 Failed attempt #1 for username: mounika123@
+INFO 2025-10-08 22:39:33,112 basehttp 10440 20772 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-10-08 22:39:33,248 basehttp 10440 20772 "GET /dashboard/ HTTP/1.1" 200 61398
+INFO 2025-10-08 22:39:49,154 basehttp 10440 20772 "GET /dashboard/ HTTP/1.1" 200 61398
+INFO 2025-10-08 22:40:02,465 basehttp 10440 20772 "GET /expert/pending/ HTTP/1.1" 200 28718
+INFO 2025-10-08 22:40:02,522 basehttp 10440 20772 "GET /media/query_images/image_116.JPG HTTP/1.1" 304 0
+INFO 2025-10-08 22:40:12,076 basehttp 10440 20772 "GET /expert/provide/1/ HTTP/1.1" 200 33087
+INFO 2025-10-08 22:41:56,088 basehttp 10440 16040 "POST /expert/provide/1/ HTTP/1.1" 200 33087
+INFO 2025-10-08 22:42:51,437 basehttp 10440 16040 "POST /expert/provide/1/ HTTP/1.1" 200 33087
+INFO 2025-10-08 22:42:58,318 basehttp 10440 16040 "GET /expert/my-advice/ HTTP/1.1" 200 17567
+INFO 2025-10-08 22:43:04,445 basehttp 10440 16040 "GET /expert/pending/ HTTP/1.1" 200 28718
+WARNING 2025-10-08 22:43:10,687 log 10440 16040 Not Found: /expert/mark-urgent/1/
+WARNING 2025-10-08 22:43:10,688 basehttp 10440 16040 "POST /expert/mark-urgent/1/ HTTP/1.1" 404 8666
+INFO 2025-10-08 22:43:19,708 basehttp 10440 16040 "GET /expert/my-advice/ HTTP/1.1" 200 17567
+INFO 2025-10-08 22:43:23,168 basehttp 10440 16040 "GET /expert/pending/ HTTP/1.1" 200 28718
+WARNING 2025-10-08 22:43:36,625 log 10440 16040 Not Found: /expert/watch/1/
+WARNING 2025-10-08 22:43:36,626 basehttp 10440 16040 "POST /expert/watch/1/ HTTP/1.1" 404 8648
+WARNING 2025-10-08 22:43:38,401 log 10440 16040 Not Found: /expert/watch/1/
+WARNING 2025-10-08 22:43:38,403 basehttp 10440 16040 "POST /expert/watch/1/ HTTP/1.1" 404 8648
+WARNING 2025-10-08 22:43:39,094 log 10440 16040 Not Found: /expert/watch/1/
+WARNING 2025-10-08 22:43:39,095 basehttp 10440 16040 "POST /expert/watch/1/ HTTP/1.1" 404 8648
+WARNING 2025-10-08 22:43:39,906 log 10440 16040 Not Found: /expert/watch/1/
+WARNING 2025-10-08 22:43:39,907 basehttp 10440 16040 "POST /expert/watch/1/ HTTP/1.1" 404 8648
+WARNING 2025-10-08 22:43:40,663 log 10440 16040 Not Found: /expert/watch/1/
+WARNING 2025-10-08 22:43:40,664 basehttp 10440 16040 "POST /expert/watch/1/ HTTP/1.1" 404 8648
+WARNING 2025-10-08 22:43:40,817 log 10440 16040 Not Found: /expert/watch/1/
+WARNING 2025-10-08 22:43:40,818 basehttp 10440 16040 "POST /expert/watch/1/ HTTP/1.1" 404 8648
+WARNING 2025-10-08 22:43:41,039 log 10440 16040 Not Found: /expert/watch/1/
+WARNING 2025-10-08 22:43:41,040 basehttp 10440 16040 "POST /expert/watch/1/ HTTP/1.1" 404 8648
+WARNING 2025-10-08 22:43:41,712 log 10440 16040 Not Found: /expert/watch/1/
+WARNING 2025-10-08 22:43:41,714 basehttp 10440 16040 "POST /expert/watch/1/ HTTP/1.1" 404 8648
+INFO 2025-10-08 22:43:42,654 basehttp 10440 16040 "GET /expert/provide/1/ HTTP/1.1" 200 33087
+INFO 2025-10-08 22:44:03,099 basehttp 10440 16040 "POST /expert/provide/1/ HTTP/1.1" 200 33087
+WARNING 2025-10-08 22:44:17,917 log 10440 16040 Forbidden (Permission denied): /query/create/
+Traceback (most recent call last):
+  File "C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 134, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 48, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+WARNING 2025-10-08 22:44:17,993 basehttp 10440 16040 "GET /query/create/ HTTP/1.1" 403 135
+WARNING 2025-10-08 22:44:20,564 log 10440 16040 Forbidden (Permission denied): /query/create/
+Traceback (most recent call last):
+  File "C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 73, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 134, in dispatch
+    return self.handle_no_permission()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\venv\Lib\site-packages\django\contrib\auth\mixins.py", line 48, in handle_no_permission
+    raise PermissionDenied(self.get_permission_denied_message())
+django.core.exceptions.PermissionDenied
+WARNING 2025-10-08 22:44:20,569 basehttp 10440 16040 "GET /query/create/ HTTP/1.1" 403 135
+INFO 2025-10-08 22:44:56,797 basehttp 10440 16040 "GET /dashboard/ HTTP/1.1" 200 61398
+INFO 2025-10-08 22:45:28,546 basehttp 10440 16040 "GET /dashboard/ HTTP/1.1" 200 61398
+INFO 2025-10-08 22:45:30,418 basehttp 10440 16040 "GET /dashboard/ HTTP/1.1" 200 61398
+INFO 2025-10-08 22:45:43,021 basehttp 10440 16040 "GET /expert/provide/1/ HTTP/1.1" 200 33087
+INFO 2025-10-08 22:46:18,591 basehttp 10440 16040 "POST /expert/provide/1/ HTTP/1.1" 200 33087
+INFO 2025-10-08 22:46:19,627 basehttp 10440 16040 "POST /expert/provide/1/ HTTP/1.1" 200 33087
+INFO 2025-10-08 22:46:19,849 basehttp 10440 16040 "POST /expert/provide/1/ HTTP/1.1" 200 33087
+INFO 2025-10-08 22:46:20,468 basehttp 10440 16040 "POST /expert/provide/1/ HTTP/1.1" 200 33087
+INFO 2025-10-08 22:46:20,699 basehttp 10440 16040 "POST /expert/provide/1/ HTTP/1.1" 200 33087
+INFO 2025-10-08 22:46:57,610 basehttp 10440 16040 "POST /expert/provide/1/ HTTP/1.1" 200 33087
+INFO 2025-10-08 22:47:05,009 basehttp 10440 16040 "POST /expert/provide/1/ HTTP/1.1" 200 33087
+INFO 2025-10-08 22:47:10,936 basehttp 10440 16040 "POST /expert/provide/1/ HTTP/1.1" 200 33087
+INFO 2025-10-08 22:47:18,448 basehttp 10440 16040 "GET /expert/pending/ HTTP/1.1" 200 28718
+INFO 2025-10-08 22:47:34,884 basehttp 10440 16040 "GET /expert/pending/ HTTP/1.1" 200 28718
+INFO 2025-10-08 22:47:36,680 basehttp 10440 16040 "GET /expert/pending/ HTTP/1.1" 200 28718
+INFO 2025-10-08 22:47:38,864 basehttp 10440 16040 "GET /expert/pending/ HTTP/1.1" 200 28718
+INFO 2025-10-08 22:47:40,292 basehttp 10440 16040 "GET /expert/pending/ HTTP/1.1" 200 28718
+INFO 2025-10-08 22:47:44,804 basehttp 10440 16040 "GET /dashboard/ HTTP/1.1" 200 61398
+INFO 2025-10-08 22:47:47,983 basehttp 10440 16040 "GET /dashboard/ HTTP/1.1" 200 61398
+INFO 2025-10-08 22:47:50,960 basehttp 10440 16040 "GET /dashboard/ HTTP/1.1" 200 61398
+INFO 2025-10-08 22:47:52,529 basehttp 10440 16040 "GET /dashboard/ HTTP/1.1" 200 61398
+WARNING 2025-10-08 22:48:07,018 log 10440 16040 Forbidden (CSRF token from POST incorrect.): /auth/login/
+WARNING 2025-10-08 22:48:07,020 basehttp 10440 16040 "POST /auth/login/ HTTP/1.1" 403 2518
+WARNING 2025-10-08 22:48:11,595 log 10440 16040 Forbidden (CSRF token from POST incorrect.): /auth/login/
+WARNING 2025-10-08 22:48:11,597 basehttp 10440 16040 "POST /auth/login/ HTTP/1.1" 403 2518
+INFO 2025-10-08 22:48:14,993 basehttp 10440 16040 "GET /auth/login/ HTTP/1.1" 200 18309
+INFO 2025-10-08 22:48:36,833 auth_backends 10440 16040 Successful login for user: admin123@gmail.com
+INFO 2025-10-08 22:48:36,845 basehttp 10440 16040 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-10-08 22:48:36,885 basehttp 10440 16040 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2025-10-08 22:48:37,321 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4350
+INFO 2025-10-08 22:48:37,384 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:48:42,877 basehttp 10440 16040 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2025-10-08 22:48:43,216 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4350
+INFO 2025-10-08 22:48:43,246 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:48:45,670 basehttp 10440 16040 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2025-10-08 22:48:46,014 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4350
+INFO 2025-10-08 22:48:46,038 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+WARNING 2025-10-08 22:48:58,530 log 10440 16040 Forbidden (CSRF token from POST incorrect.): /auth/logout/
+WARNING 2025-10-08 22:48:58,532 basehttp 10440 16040 "POST /auth/logout/ HTTP/1.1" 403 2518
+WARNING 2025-10-08 22:49:04,535 log 10440 16040 Forbidden (CSRF token from POST incorrect.): /auth/logout/
+WARNING 2025-10-08 22:49:04,537 basehttp 10440 16040 "POST /auth/logout/ HTTP/1.1" 403 2518
+INFO 2025-10-08 22:49:19,006 basehttp 10440 16040 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-10-08 22:49:19,020 basehttp 10440 16040 "GET / HTTP/1.1" 200 17613
+INFO 2025-10-08 22:49:22,834 basehttp 10440 16040 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2025-10-08 22:49:48,580 auth_backends 10440 16040 Failed attempt #1 for username: ravikumar123@
+INFO 2025-10-08 22:49:49,969 basehttp 10440 16040 "POST /auth/login/ HTTP/1.1" 200 12578
+WARNING 2025-10-08 22:50:10,773 auth_backends 10440 16040 Failed attempt #1 for username: ravikumar123@gmail.com
+WARNING 2025-10-08 22:50:10,773 auth_backends 10440 16040 Failed login attempt for user: ravikumar123@gmail.com
+INFO 2025-10-08 22:50:12,181 basehttp 10440 16040 "POST /auth/login/ HTTP/1.1" 200 12587
+WARNING 2025-10-08 22:50:38,508 auth_backends 10440 16040 Failed attempt #2 for username: ravikumar123@
+INFO 2025-10-08 22:50:39,930 basehttp 10440 16040 "POST /auth/login/ HTTP/1.1" 200 12578
+WARNING 2025-10-08 22:50:55,384 auth_backends 10440 16040 Failed attempt #1 for username: ravikumar@123
+INFO 2025-10-08 22:50:56,750 basehttp 10440 16040 "POST /auth/login/ HTTP/1.1" 200 12578
+WARNING 2025-10-08 22:51:27,146 auth_backends 10440 16040 Failed attempt #2 for username: ravikumar123@gmail.com
+WARNING 2025-10-08 22:51:27,146 auth_backends 10440 16040 Failed login attempt for user: ravikumar123@gmail.com
+INFO 2025-10-08 22:51:28,567 basehttp 10440 16040 "POST /auth/login/ HTTP/1.1" 200 12587
+INFO 2025-10-08 22:51:47,020 auth_backends 10440 16040 Successful login for user: ravikumar123@gmail.com
+INFO 2025-10-08 22:51:47,032 basehttp 10440 16040 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-10-08 22:51:48,262 basehttp 10440 16040 "GET /dashboard/ HTTP/1.1" 200 25476
+INFO 2025-10-08 22:51:55,600 basehttp 10440 16040 "GET /query/history/ HTTP/1.1" 200 22933
+INFO 2025-10-08 22:52:07,530 basehttp 10440 16040 "GET /query/1/ HTTP/1.1" 200 22414
+INFO 2025-10-08 22:53:11,715 basehttp 10440 16040 "GET /auth/login/ HTTP/1.1" 200 19037
+INFO 2025-10-08 22:53:35,548 auth_backends 10440 16040 Successful login for user: admin123@gmail.com
+INFO 2025-10-08 22:53:35,560 basehttp 10440 16040 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-10-08 22:53:35,595 basehttp 10440 16040 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2025-10-08 22:53:36,042 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4350
+INFO 2025-10-08 22:53:36,100 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:54:05,261 basehttp 10440 16040 "POST /ajax/admin/users/bulk-action/ HTTP/1.1" 200 74
+INFO 2025-10-08 22:54:07,651 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4351
+INFO 2025-10-08 22:54:07,687 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:54:13,784 basehttp 10440 16040 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2025-10-08 22:54:14,121 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4351
+INFO 2025-10-08 22:54:14,148 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:54:15,660 basehttp 10440 16040 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2025-10-08 22:54:15,988 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4351
+INFO 2025-10-08 22:54:16,025 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:54:17,206 basehttp 10440 16040 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2025-10-08 22:54:17,562 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4351
+INFO 2025-10-08 22:54:17,588 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:54:27,962 basehttp 10440 16040 "POST /ajax/admin/users/bulk-action/ HTTP/1.1" 200 78
+INFO 2025-10-08 22:54:29,704 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4351
+INFO 2025-10-08 22:54:29,749 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:54:41,635 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4351
+INFO 2025-10-08 22:54:41,656 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:54:43,138 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4351
+INFO 2025-10-08 22:54:43,157 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:54:44,224 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4351
+INFO 2025-10-08 22:54:44,243 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:54:44,447 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4351
+INFO 2025-10-08 22:54:44,468 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:54:45,090 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4351
+INFO 2025-10-08 22:54:45,112 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:54:45,807 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4351
+INFO 2025-10-08 22:54:45,827 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:54:46,020 basehttp 10440 16040 "GET /ajax/admin/users/ HTTP/1.1" 200 4351
+INFO 2025-10-08 22:54:46,039 basehttp 10440 16040 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:54:48,093 basehttp 10440 16040 "GET /admin/core/user/2/change/ HTTP/1.1" 200 26450
+INFO 2025-10-08 22:54:48,204 basehttp 10440 16040 "GET /static/admin/css/forms.css HTTP/1.1" 200 9090
+INFO 2025-10-08 22:54:48,216 basehttp 10440 24548 "GET /admin/jsi18n/ HTTP/1.1" 200 3325
+INFO 2025-10-08 22:54:48,228 basehttp 10440 14984 "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2025-10-08 22:54:48,251 basehttp 10440 24548 "GET /static/admin/css/widgets.css HTTP/1.1" 200 11921
+INFO 2025-10-08 22:54:48,254 basehttp 10440 13012 "GET /static/admin/js/calendar.js HTTP/1.1" 200 8466
+INFO 2025-10-08 22:54:48,258 basehttp 10440 1724 "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 200 19319
+INFO 2025-10-08 22:54:48,276 basehttp 10440 16040 "GET /static/admin/js/core.js HTTP/1.1" 200 5682
+INFO 2025-10-08 22:54:48,306 basehttp 10440 14984 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 8943
+INFO 2025-10-08 22:54:48,320 basehttp 10440 1724 "GET /static/admin/js/SelectFilter2.js HTTP/1.1" 200 15292
+INFO 2025-10-08 22:54:48,326 basehttp 10440 24548 "GET /static/admin/js/SelectBox.js HTTP/1.1" 200 4530
+INFO 2025-10-08 22:54:48,330 basehttp 10440 13012 "GET /static/admin/js/actions.js HTTP/1.1" 200 7872
+INFO 2025-10-08 22:54:48,334 basehttp 10440 16040 "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2025-10-08 22:54:48,362 basehttp 10440 14984 "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2025-10-08 22:54:48,371 basehttp 10440 13012 "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2025-10-08 22:54:48,382 basehttp 10440 18028 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 292458
+INFO 2025-10-08 22:54:48,454 basehttp 10440 18028 "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2025-10-08 22:54:48,503 basehttp 10440 1724 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 232381
+INFO 2025-10-08 22:54:48,782 basehttp 10440 1724 "GET /static/admin/img/icon-unknown.svg HTTP/1.1" 200 655
+INFO 2025-10-08 22:54:48,791 basehttp 10440 18028 "GET /static/admin/img/search.svg HTTP/1.1" 200 458
+INFO 2025-10-08 22:54:48,791 basehttp 10440 24548 "GET /static/admin/img/icon-clock.svg HTTP/1.1" 200 677
+INFO 2025-10-08 22:54:48,795 basehttp 10440 14984 "GET /static/admin/img/icon-unknown-alt.svg HTTP/1.1" 200 655
+INFO 2025-10-08 22:54:48,799 basehttp 10440 13012 "GET /static/admin/img/selector-icons.svg HTTP/1.1" 200 3291
+INFO 2025-10-08 22:54:48,800 basehttp 10440 16040 "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 200 1086
+INFO 2025-10-08 22:55:05,115 basehttp 10440 16040 "GET /admin/core/user/2/delete/ HTTP/1.1" 200 9388
+INFO 2025-10-08 22:55:05,235 basehttp 10440 16040 "GET /static/admin/js/cancel.js HTTP/1.1" 200 884
+INFO 2025-10-08 22:55:07,723 basehttp 10440 16040 "POST /admin/core/user/2/delete/ HTTP/1.1" 302 0
+INFO 2025-10-08 22:55:07,993 basehttp 10440 16040 "GET /admin/core/user/ HTTP/1.1" 200 18760
+INFO 2025-10-08 22:55:08,067 basehttp 10440 13012 "GET /admin/jsi18n/ HTTP/1.1" 200 3325
+INFO 2025-10-08 22:55:08,087 basehttp 10440 24548 "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+INFO 2025-10-08 22:55:08,089 basehttp 10440 16040 "GET /static/admin/css/changelists.css HTTP/1.1" 200 6566
+INFO 2025-10-08 22:55:08,091 basehttp 10440 14984 "GET /static/admin/img/icon-no.svg HTTP/1.1" 200 560
+INFO 2025-10-08 22:55:08,141 basehttp 10440 16040 "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+INFO 2025-10-08 22:55:08,141 basehttp 10440 14984 "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2025-10-08 22:55:08,148 basehttp 10440 24548 "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1097
+INFO 2025-10-08 22:55:19,259 basehttp 10440 24548 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2025-10-08 22:55:19,618 basehttp 10440 24548 "GET /ajax/admin/users/ HTTP/1.1" 200 3929
+INFO 2025-10-08 22:55:19,643 basehttp 10440 24548 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-08 22:56:36,314 basehttp 10440 24548 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-10-08 22:56:36,333 basehttp 10440 24548 "GET / HTTP/1.1" 200 17613
+INFO 2025-10-09 11:12:26,165 autoreload 19692 9732 Watching for file changes with StatReloader
+INFO 2025-10-09 11:12:34,279 basehttp 19692 6264 "GET / HTTP/1.1" 200 17613
+WARNING 2025-10-09 11:12:37,449 log 19692 6876 Not Found: /favicon.ico
+WARNING 2025-10-09 11:12:37,450 basehttp 19692 6876 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2025-10-09 11:12:53,504 basehttp 19692 6876 "GET / HTTP/1.1" 200 17613
+INFO 2025-10-09 11:12:56,263 basehttp 19692 6876 "GET /auth/signup/ HTTP/1.1" 200 15899
+INFO 2025-10-09 11:13:03,545 basehttp 19692 6876 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2025-10-09 11:13:21,097 auth_backends 19692 6876 Failed attempt #1 for username: ravikumar123@
+INFO 2025-10-09 11:13:22,395 basehttp 19692 6876 "POST /auth/login/ HTTP/1.1" 200 12578
+WARNING 2025-10-09 11:13:38,048 auth_backends 19692 3948 Failed attempt #1 for username: ravikumar123@gmail.com
+INFO 2025-10-09 11:13:39,336 basehttp 19692 3948 "POST /auth/login/ HTTP/1.1" 200 12587
+WARNING 2025-10-09 11:15:00,925 auth_backends 19692 3948 Failed attempt #1 for username: aarav@123
+INFO 2025-10-09 11:15:02,262 basehttp 19692 3948 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-10-09 11:15:02,310 basehttp 19692 3948 "GET /dashboard/ HTTP/1.1" 200 22453
+INFO 2025-10-09 11:15:10,917 basehttp 19692 3948 "GET /ai/diagnose/ HTTP/1.1" 200 30634
+INFO 2025-10-09 11:15:35,544 views 19692 3948 Starting AI diagnosis for image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_116_LoYMJuq.JPG
+INFO 2025-10-09 11:15:37,799 utils 19692 3948 Analyzing image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_116_LoYMJuq.JPG
+INFO 2025-10-09 11:15:42,987 views 19692 16596 Starting AI diagnosis for image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_116_fniRphN.JPG
+INFO 2025-10-09 11:15:42,988 utils 19692 16596 Analyzing image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_116_fniRphN.JPG
+WARNING 2025-10-09 11:15:47,801 utils 19692 3948 AI prediction timed out, using fallback analysis
+INFO 2025-10-09 11:15:47,802 utils 19692 3948 Timeout Fallback Prediction: Tomato - Bacterial Spot (confidence: 0.790)
+INFO 2025-10-09 11:15:47,803 views 19692 3948 AI diagnosis completed: Tomato - Bacterial Spot, confidence: 0.79
+INFO 2025-10-09 11:15:47,836 basehttp 19692 3948 - Broken pipe from ('127.0.0.1', 59620)
+WARNING 2025-10-09 11:15:52,999 utils 19692 16596 AI prediction timed out, using fallback analysis
+INFO 2025-10-09 11:15:53,000 utils 19692 16596 Timeout Fallback Prediction: Apple - Apple Scab (confidence: 0.820)
+INFO 2025-10-09 11:15:53,000 views 19692 16596 AI diagnosis completed: Apple - Apple Scab, confidence: 0.82
+INFO 2025-10-09 11:15:53,019 basehttp 19692 16596 "POST /ai/diagnose/ HTTP/1.1" 200 36476
+INFO 2025-10-09 11:15:53,259 basehttp 19692 16596 "GET /media/ai_diagnosis/image_116_fniRphN.JPG HTTP/1.1" 200 16483
+INFO 2025-10-09 11:16:02,976 basehttp 19692 16596 "GET /ai/diagnose/ HTTP/1.1" 200 30634
+INFO 2025-10-09 11:16:16,577 basehttp 19692 16596 "GET /dashboard/ HTTP/1.1" 200 22453
+INFO 2025-10-09 11:16:30,610 market_service 19692 16596 Attempting to fetch real-time market data
+INFO 2025-10-09 11:16:30,612 market_service 19692 16596 Successfully fetched 10 real-time market prices
+INFO 2025-10-09 11:16:30,719 basehttp 19692 16596 "GET /market/prices/ HTTP/1.1" 200 41732
+INFO 2025-10-09 11:16:31,210 views 19692 16596 Fetching real-time market prices via AJAX
+INFO 2025-10-09 11:16:31,213 market_service 19692 16596 Attempting to fetch real-time market data
+INFO 2025-10-09 11:16:31,215 market_service 19692 16596 Successfully fetched 10 real-time market prices
+INFO 2025-10-09 11:16:31,215 market_service 19692 16596 Attempting to fetch real-time market data
+INFO 2025-10-09 11:16:31,216 market_service 19692 16596 Successfully fetched 10 real-time market prices
+INFO 2025-10-09 11:16:31,231 views 19692 16596 Successfully fetched 10 market prices
+INFO 2025-10-09 11:16:31,237 basehttp 19692 16596 "GET /ajax/market-prices/ HTTP/1.1" 200 2529
+WARNING 2025-10-09 11:16:34,808 saving_utils 19692 13892 Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+WARNING 2025-10-09 11:16:34,809 saving_utils 19692 6760 Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+INFO 2025-10-09 11:16:34,862 utils 19692 6760 AI model loaded successfully
+INFO 2025-10-09 11:16:34,863 utils 19692 13892 AI model loaded successfully
+INFO 2025-10-09 11:16:35,799 basehttp 19692 16596 "GET /inventory/ HTTP/1.1" 200 14914
+INFO 2025-10-09 11:16:41,947 utils 19692 13892 AI Prediction: Potato - Late Blight (confidence: 0.862)
+INFO 2025-10-09 11:16:41,950 utils 19692 6760 AI Prediction: Potato - Late Blight (confidence: 0.862)
+INFO 2025-10-09 11:20:30,468 autoreload 15148 15532 Watching for file changes with StatReloader
+INFO 2025-10-09 11:20:41,184 basehttp 15148 18672 "GET / HTTP/1.1" 200 17613
+INFO 2025-10-09 11:21:08,592 basehttp 15148 13916 "GET / HTTP/1.1" 200 17613
+WARNING 2025-10-09 11:22:32,799 log 15148 12108 Not Found: /favicon.ico
+WARNING 2025-10-09 11:22:32,800 basehttp 15148 12108 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2025-10-09 11:23:30,682 basehttp 15148 14388 "GET / HTTP/1.1" 200 17613
+INFO 2025-10-09 11:24:19,551 basehttp 15148 14864 "GET / HTTP/1.1" 200 17613
+WARNING 2025-10-09 11:24:40,429 log 15148 7276 Not Found: /favicon.ico
+WARNING 2025-10-09 11:24:40,431 basehttp 15148 7276 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2025-10-09 11:24:53,788 basehttp 15148 13972 "GET / HTTP/1.1" 200 17613
+INFO 2025-10-09 11:25:10,322 basehttp 15148 13972 "GET / HTTP/1.1" 200 17613
+INFO 2025-10-09 11:25:15,188 basehttp 15148 18752 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2025-10-09 11:25:30,117 auth_backends 15148 18752 Failed attempt #1 for username: aarav@123
+INFO 2025-10-09 11:25:31,371 basehttp 15148 18752 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-10-09 11:25:31,455 basehttp 15148 18752 "GET /dashboard/ HTTP/1.1" 200 22453
+INFO 2025-10-09 11:28:28,347 basehttp 15148 18752 "GET /query/create/ HTTP/1.1" 200 22987
+INFO 2025-10-09 11:28:44,086 basehttp 15148 18752 "GET /ai/diagnose/ HTTP/1.1" 200 30634
+INFO 2025-10-09 11:28:56,129 views 15148 18752 Starting AI diagnosis for image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_116_9QPNH93.JPG
+INFO 2025-10-09 11:28:58,275 utils 15148 18752 Analyzing image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_116_9QPNH93.JPG
+WARNING 2025-10-09 11:29:08,286 utils 15148 18752 AI prediction timed out, using fallback analysis
+INFO 2025-10-09 11:29:08,287 utils 15148 18752 Timeout Fallback Prediction: Cherry - Powdery Mildew (confidence: 0.760)
+INFO 2025-10-09 11:29:08,288 views 15148 18752 AI diagnosis completed: Cherry - Powdery Mildew, confidence: 0.76
+INFO 2025-10-09 11:29:08,318 basehttp 15148 18752 "POST /ai/diagnose/ HTTP/1.1" 200 36465
+INFO 2025-10-09 11:29:08,584 basehttp 15148 18752 "GET /media/ai_diagnosis/image_116_9QPNH93.JPG HTTP/1.1" 200 16483
+WARNING 2025-10-09 11:29:48,456 saving_utils 15148 10708 Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+INFO 2025-10-09 11:29:48,498 utils 15148 10708 AI model loaded successfully
+INFO 2025-10-09 11:29:52,549 utils 15148 10708 AI Prediction: Potato - Late Blight (confidence: 0.862)
+INFO 2025-10-09 11:29:54,892 basehttp 15148 18752 "GET /ai/diagnose/ HTTP/1.1" 200 30634
+INFO 2025-10-12 19:03:29,392 autoreload 14156 14020 Watching for file changes with StatReloader
+INFO 2025-10-12 19:03:36,381 basehttp 14156 24256 "GET / HTTP/1.1" 200 17613
+WARNING 2025-10-12 19:03:38,179 log 14156 2416 Not Found: /favicon.ico
+WARNING 2025-10-12 19:03:38,181 basehttp 14156 2416 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2025-10-12 19:04:24,319 basehttp 14156 14644 "GET /auth/signup/ HTTP/1.1" 200 15899
+INFO 2025-10-12 19:05:07,187 basehttp 14156 15188 "GET /auth/login/ HTTP/1.1" 200 12175
+INFO 2025-10-12 19:06:05,050 auth_backends 14156 15188 Successful login for user: admin123@gmail.com
+INFO 2025-10-12 19:06:05,065 basehttp 14156 15188 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-10-12 19:06:05,248 basehttp 14156 15188 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2025-10-12 19:06:05,782 basehttp 14156 15188 "GET /ajax/admin/users/ HTTP/1.1" 200 3959
+INFO 2025-10-12 19:06:05,841 basehttp 14156 15188 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-12 19:07:00,922 basehttp 14156 15188 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-10-12 19:07:00,934 basehttp 14156 15188 "GET / HTTP/1.1" 200 17613
+INFO 2025-10-12 19:07:03,862 basehttp 14156 15188 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2025-10-12 19:07:54,951 auth_backends 14156 15188 Failed attempt #1 for username: aarav@123
+INFO 2025-10-12 19:07:56,260 basehttp 14156 15188 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-10-12 19:07:56,329 basehttp 14156 15188 "GET /dashboard/ HTTP/1.1" 200 22453
+INFO 2025-10-12 19:08:25,679 basehttp 14156 15188 "GET /query/create/ HTTP/1.1" 200 22987
+INFO 2025-10-12 19:10:01,902 email_utils 14156 15188 Query confirmation sent to aarav@123gmail.com for query 2
+INFO 2025-10-12 19:10:06,798 email_utils 14156 15188 New query notification sent to expert mounika123@gmail.com
+INFO 2025-10-12 19:10:06,800 basehttp 14156 15188 "POST /query/create/ HTTP/1.1" 302 0
+INFO 2025-10-12 19:10:06,943 basehttp 14156 15188 "GET /query/history/ HTTP/1.1" 200 23671
+INFO 2025-10-12 19:10:07,161 basehttp 14156 15188 "GET /media/query_images/image_273.JPG HTTP/1.1" 200 22121
+INFO 2025-10-12 19:10:24,159 basehttp 14156 15188 "GET /query/2/ HTTP/1.1" 200 22393
+INFO 2025-10-12 19:10:24,217 basehttp 14156 15188 "GET /media/query_images/image_273.JPG HTTP/1.1" 304 0
+INFO 2025-10-12 19:10:37,473 basehttp 14156 15188 "GET /dashboard/ HTTP/1.1" 200 23696
+INFO 2025-10-12 19:10:40,208 basehttp 14156 15188 "GET /query/create/ HTTP/1.1" 200 22987
+INFO 2025-10-12 19:10:59,323 basehttp 14156 15188 "GET /ai/diagnose/ HTTP/1.1" 200 30634
+INFO 2025-10-12 19:11:47,745 views 14156 15188 Starting AI diagnosis for image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_647.JPG
+INFO 2025-10-12 19:11:49,946 utils 14156 15188 Analyzing image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_647.JPG
+WARNING 2025-10-12 19:11:59,959 utils 14156 15188 AI prediction timed out, using fallback analysis
+INFO 2025-10-12 19:11:59,960 utils 14156 15188 Timeout Fallback Prediction: Tomato - Leaf Mold (confidence: 0.740)
+INFO 2025-10-12 19:11:59,961 views 14156 15188 AI diagnosis completed: Tomato - Leaf Mold, confidence: 0.74
+INFO 2025-10-12 19:11:59,996 basehttp 14156 15188 "POST /ai/diagnose/ HTTP/1.1" 200 36445
+INFO 2025-10-12 19:12:00,105 basehttp 14156 15188 "GET /media/ai_diagnosis/image_647.JPG HTTP/1.1" 200 15747
+INFO 2025-10-12 19:12:27,932 basehttp 14156 15188 "GET /library/ HTTP/1.1" 200 44976
+WARNING 2025-10-12 19:12:42,642 saving_utils 14156 8364 Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+INFO 2025-10-12 19:12:42,708 utils 14156 8364 AI model loaded successfully
+INFO 2025-10-12 19:12:45,672 basehttp 14156 15188 "GET /query/history/ HTTP/1.1" 200 22914
+INFO 2025-10-12 19:12:45,725 basehttp 14156 15188 "GET /media/query_images/image_273.JPG HTTP/1.1" 304 0
+INFO 2025-10-12 19:12:47,060 utils 14156 8364 AI Prediction: Tomato - Late Blight (confidence: 0.690)
+INFO 2025-10-12 19:12:57,075 basehttp 14156 15188 "GET /dashboard/ HTTP/1.1" 200 23696
+INFO 2025-10-12 19:13:01,681 basehttp 14156 15188 "GET /dashboard/profile/update/ HTTP/1.1" 200 22038
+INFO 2025-10-12 19:13:13,317 basehttp 14156 15188 "POST /dashboard/profile/update/ HTTP/1.1" 302 0
+INFO 2025-10-12 19:13:13,379 basehttp 14156 15188 "GET /dashboard/profile/ HTTP/1.1" 200 24078
+INFO 2025-10-12 19:13:28,056 basehttp 14156 15188 "GET /dashboard/ HTTP/1.1" 200 24748
+INFO 2025-10-12 19:13:42,792 basehttp 14156 15188 "GET /query/history/ HTTP/1.1" 200 22914
+INFO 2025-10-12 19:13:42,857 basehttp 14156 15188 "GET /media/query_images/image_273.JPG HTTP/1.1" 304 0
+INFO 2025-10-12 19:14:03,574 market_service 14156 15188 Attempting to fetch real-time market data
+INFO 2025-10-12 19:14:03,579 market_service 14156 15188 Successfully fetched 10 real-time market prices
+INFO 2025-10-12 19:14:03,689 basehttp 14156 15188 "GET /market/prices/ HTTP/1.1" 200 41722
+INFO 2025-10-12 19:14:04,258 views 14156 15188 Fetching real-time market prices via AJAX
+INFO 2025-10-12 19:14:04,259 market_service 14156 15188 Attempting to fetch real-time market data
+INFO 2025-10-12 19:14:04,260 market_service 14156 15188 Successfully fetched 10 real-time market prices
+INFO 2025-10-12 19:14:04,260 market_service 14156 15188 Attempting to fetch real-time market data
+INFO 2025-10-12 19:14:04,261 market_service 14156 15188 Successfully fetched 10 real-time market prices
+INFO 2025-10-12 19:14:04,262 views 14156 15188 Successfully fetched 10 market prices
+INFO 2025-10-12 19:14:04,264 basehttp 14156 15188 "GET /ajax/market-prices/ HTTP/1.1" 200 2529
+INFO 2025-10-12 19:14:21,071 weather_service 14156 15188 Successfully fetched weather data for coordinates (17.4784512, 78.3712256)
+INFO 2025-10-12 19:14:21,107 basehttp 14156 15188 "GET /ajax/weather-by-location/?lat=17.4784512&lon=78.3712256 HTTP/1.1" 200 323
+INFO 2025-10-12 19:14:47,905 basehttp 14156 15188 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-10-12 19:14:47,917 basehttp 14156 15188 "GET / HTTP/1.1" 200 17613
+INFO 2025-10-12 19:14:54,148 basehttp 14156 15188 "GET /auth/login/ HTTP/1.1" 200 12175
+INFO 2025-10-12 19:15:37,419 auth_backends 14156 15188 Successful login for user: admin123@gmail.com
+INFO 2025-10-12 19:15:37,434 basehttp 14156 15188 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-10-12 19:15:37,471 basehttp 14156 15188 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2025-10-12 19:15:37,992 basehttp 14156 15188 "GET /ajax/admin/users/ HTTP/1.1" 200 3959
+INFO 2025-10-12 19:15:38,024 basehttp 14156 15188 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 1352
+INFO 2025-10-12 19:16:20,031 basehttp 14156 15188 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-10-12 19:16:20,044 basehttp 14156 15188 "GET / HTTP/1.1" 200 17613
+INFO 2025-10-12 19:39:21,421 autoreload 18900 952 Watching for file changes with StatReloader
+INFO 2025-10-12 19:39:29,322 basehttp 18900 19252 "GET / HTTP/1.1" 200 17613
+WARNING 2025-10-12 19:39:30,860 log 18900 21488 Not Found: /favicon.ico
+WARNING 2025-10-12 19:39:30,862 basehttp 18900 21488 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2025-10-12 19:39:35,176 basehttp 18900 2668 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2025-10-12 19:40:15,184 auth_backends 18900 2668 Failed attempt #1 for username: aarav@123
+INFO 2025-10-12 19:40:16,429 basehttp 18900 2668 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-10-12 19:40:16,607 basehttp 18900 2668 "GET /dashboard/ HTTP/1.1" 200 24750
+INFO 2025-10-12 19:41:44,029 basehttp 18900 2668 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2025-10-12 19:41:44,047 basehttp 18900 2668 "GET / HTTP/1.1" 200 17613
+INFO 2025-11-15 12:38:04,924 autoreload 9856 5592 Watching for file changes with StatReloader
+INFO 2025-11-15 12:38:42,269 basehttp 9856 12984 "GET / HTTP/1.1" 200 17613
+INFO 2025-11-15 12:40:06,978 basehttp 9856 9124 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2025-11-15 12:41:05,483 log 9856 9124 Not Found: /favicon.ico
+WARNING 2025-11-15 12:41:05,484 basehttp 9856 9124 "GET /favicon.ico HTTP/1.1" 404 7084
+WARNING 2025-11-15 12:41:25,795 auth_backends 9856 9124 Failed attempt #1 for username: Priya@123
+INFO 2025-11-15 12:41:27,184 basehttp 9856 9124 "POST /auth/login/ HTTP/1.1" 200 12574
+WARNING 2025-11-15 12:41:48,367 auth_backends 9856 9124 Failed attempt #2 for username: Priya@123
+INFO 2025-11-15 12:41:49,762 basehttp 9856 9124 "POST /auth/login/ HTTP/1.1" 200 12574
+WARNING 2025-11-15 12:42:06,080 auth_backends 9856 9124 Failed attempt #1 for username: priya@123
+INFO 2025-11-15 12:42:07,362 basehttp 9856 9124 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2025-11-15 12:42:07,445 basehttp 9856 9124 "GET /dashboard/ HTTP/1.1" 200 22452
+INFO 2025-11-15 13:07:30,384 basehttp 9856 14980 "GET /query/create/ HTTP/1.1" 200 22987
+INFO 2025-11-15 13:07:43,273 basehttp 9856 14980 "GET /ai/diagnose/ HTTP/1.1" 200 30634
+INFO 2025-11-15 13:07:55,367 views 9856 14980 Starting AI diagnosis for image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_82.JPG
+INFO 2025-11-15 13:07:57,526 utils 9856 14980 Analyzing image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_82.JPG
+WARNING 2025-11-15 13:08:07,548 utils 9856 14980 AI prediction timed out, using fallback analysis
+INFO 2025-11-15 13:08:07,548 utils 9856 14980 Timeout Fallback Prediction: Tomato - Bacterial Spot (confidence: 0.790)
+INFO 2025-11-15 13:08:07,549 views 9856 14980 AI diagnosis completed: Tomato - Bacterial Spot, confidence: 0.79
+INFO 2025-11-15 13:08:07,578 basehttp 9856 14980 "POST /ai/diagnose/ HTTP/1.1" 200 36458
+INFO 2025-11-15 13:08:07,809 basehttp 9856 14980 "GET /media/ai_diagnosis/image_82.JPG HTTP/1.1" 200 22889
+INFO 2025-11-15 13:08:24,829 basehttp 9856 14980 "GET /ai/diagnose/ HTTP/1.1" 200 30634
+WARNING 2025-11-15 13:08:51,990 saving_utils 9856 6936 Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+INFO 2025-11-15 13:08:52,038 utils 9856 6936 AI model loaded successfully
+INFO 2025-11-15 13:08:57,067 utils 9856 6936 AI Prediction: Tomato - Septoria Leaf Spot (confidence: 0.925)
+INFO 2026-01-06 11:10:02,152 autoreload 540 5864 Watching for file changes with StatReloader
+INFO 2026-01-06 11:10:15,127 basehttp 540 11632 "GET / HTTP/1.1" 200 17613
+WARNING 2026-01-06 11:10:18,426 log 540 11632 Not Found: /favicon.ico
+WARNING 2026-01-06 11:10:18,428 basehttp 540 11632 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2026-01-06 11:10:23,480 basehttp 540 11632 "GET /auth/login/ HTTP/1.1" 200 12175
+INFO 2026-01-06 11:11:33,749 basehttp 540 11632 "GET /auth/login/ HTTP/1.1" 200 12175
+INFO 2026-01-06 11:12:23,292 auth_backends 540 11632 Successful login for user: admin123@gmail.com
+INFO 2026-01-06 11:12:23,303 basehttp 540 11632 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2026-01-06 11:12:23,492 basehttp 540 11632 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2026-01-06 11:12:23,891 basehttp 540 11632 "GET /ajax/admin/users/ HTTP/1.1" 200 3989
+INFO 2026-01-06 11:12:23,940 basehttp 540 11632 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 30
+INFO 2026-01-06 11:22:14,868 basehttp 540 15800 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2026-01-06 11:22:14,877 basehttp 540 15800 "GET / HTTP/1.1" 200 17613
+INFO 2026-01-06 11:22:17,098 basehttp 540 15800 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2026-01-06 11:23:01,617 auth_backends 540 15800 Failed attempt #1 for username: priya@123
+INFO 2026-01-06 11:23:02,356 basehttp 540 15800 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2026-01-06 11:23:02,429 basehttp 540 15800 "GET /dashboard/ HTTP/1.1" 200 22452
+INFO 2026-01-06 11:23:08,900 basehttp 540 15800 "GET /query/create/ HTTP/1.1" 200 22987
+ERROR 2026-01-06 11:24:44,254 email_utils 540 15800 Failed to send query confirmation to priya@123gmail.com: Connection unexpectedly closed: [WinError 10053] An established connection was aborted by the software in your host machine
+ERROR 2026-01-06 11:24:55,519 email_utils 540 15800 Failed to send query notification to expert mounika123@gmail.com: [Errno 11001] getaddrinfo failed
+INFO 2026-01-06 11:24:55,522 basehttp 540 15800 "POST /query/create/ HTTP/1.1" 302 0
+INFO 2026-01-06 11:24:55,637 basehttp 540 23712 "GET /query/history/ HTTP/1.1" 200 23642
+INFO 2026-01-06 11:24:55,792 basehttp 540 23712 "GET /media/query_images/image_82.JPG HTTP/1.1" 200 22889
+INFO 2026-01-06 11:25:32,198 basehttp 540 23712 "GET / HTTP/1.1" 200 22930
+INFO 2026-01-06 11:25:39,216 basehttp 540 23712 "GET /dashboard/ HTTP/1.1" 200 23680
+INFO 2026-01-06 11:26:23,795 basehttp 540 23712 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2026-01-06 11:26:23,802 basehttp 540 23712 "GET / HTTP/1.1" 200 17613
+INFO 2026-01-06 11:26:25,930 basehttp 540 23712 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2026-01-06 11:27:58,875 auth_backends 540 23712 Failed attempt #1 for username: mounika123@
+INFO 2026-01-06 11:27:59,588 basehttp 540 23712 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2026-01-06 11:27:59,733 basehttp 540 23712 "GET /dashboard/ HTTP/1.1" 200 63360
+INFO 2026-01-06 11:28:11,449 basehttp 540 23712 "GET /expert/pending/ HTTP/1.1" 200 36184
+INFO 2026-01-06 11:28:11,507 basehttp 540 23712 "GET /media/query_images/image_82.JPG HTTP/1.1" 304 0
+INFO 2026-01-06 11:28:11,530 basehttp 540 22756 "GET /media/query_images/image_273.JPG HTTP/1.1" 200 22121
+INFO 2026-01-06 11:28:46,679 basehttp 540 29868 "GET /expert/provide/3/ HTTP/1.1" 200 33075
+INFO 2026-01-06 11:28:46,705 basehttp 540 29868 "GET /media/query_images/image_82.JPG HTTP/1.1" 304 0
+INFO 2026-01-06 11:29:37,803 basehttp 540 29868 "POST /expert/provide/3/ HTTP/1.1" 200 33075
+INFO 2026-01-06 11:29:37,839 basehttp 540 29868 "GET /media/query_images/image_82.JPG HTTP/1.1" 304 0
+INFO 2026-01-06 11:46:00,595 autoreload 540 5864 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:46:02,024 autoreload 11344 16124 Watching for file changes with StatReloader
+INFO 2026-01-06 11:46:05,530 autoreload 11344 16124 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:46:06,778 autoreload 29332 14268 Watching for file changes with StatReloader
+INFO 2026-01-06 11:46:11,255 autoreload 29332 14268 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:46:12,540 autoreload 26536 20616 Watching for file changes with StatReloader
+INFO 2026-01-06 11:46:15,683 autoreload 26536 20616 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:46:16,961 autoreload 7896 25280 Watching for file changes with StatReloader
+INFO 2026-01-06 11:46:22,438 autoreload 7896 25280 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:46:23,697 autoreload 27680 8060 Watching for file changes with StatReloader
+INFO 2026-01-06 11:46:25,082 autoreload 27680 8060 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:46:26,272 autoreload 20300 16676 Watching for file changes with StatReloader
+INFO 2026-01-06 11:46:27,652 autoreload 20300 16676 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:46:28,842 autoreload 6096 30712 Watching for file changes with StatReloader
+INFO 2026-01-06 11:46:30,203 autoreload 6096 30712 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:46:31,435 autoreload 7100 27092 Watching for file changes with StatReloader
+INFO 2026-01-06 11:46:32,806 autoreload 7100 27092 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:46:33,954 autoreload 7604 13272 Watching for file changes with StatReloader
+INFO 2026-01-06 11:46:35,326 autoreload 7604 13272 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:46:36,487 autoreload 24728 22896 Watching for file changes with StatReloader
+INFO 2026-01-06 11:46:40,946 autoreload 24728 22896 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:46:42,139 autoreload 11612 25628 Watching for file changes with StatReloader
+INFO 2026-01-06 11:46:47,597 autoreload 11612 25628 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:46:48,846 autoreload 25976 15128 Watching for file changes with StatReloader
+INFO 2026-01-06 11:46:54,337 autoreload 25976 15128 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:46:55,541 autoreload 1444 24924 Watching for file changes with StatReloader
+INFO 2026-01-06 11:46:56,936 autoreload 1444 24924 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:46:58,028 autoreload 28804 13400 Watching for file changes with StatReloader
+INFO 2026-01-06 11:47:00,381 autoreload 28804 13400 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:47:01,517 autoreload 24472 26692 Watching for file changes with StatReloader
+INFO 2026-01-06 11:47:28,768 basehttp 24472 29972 "GET / HTTP/1.1" 200 17613
+INFO 2026-01-06 11:48:10,462 basehttp 24472 29972 "POST /expert/provide/3/ HTTP/1.1" 302 0
+INFO 2026-01-06 11:48:10,509 basehttp 24472 29972 "GET /auth/login/?next=/expert/provide/3/ HTTP/1.1" 200 12175
+WARNING 2026-01-06 11:49:21,706 auth_backends 24472 29972 Failed attempt #1 for username: mounika123@
+INFO 2026-01-06 11:49:22,449 basehttp 24472 29972 "POST /auth/login/?next=/expert/provide/3/ HTTP/1.1" 302 0
+INFO 2026-01-06 11:49:22,506 basehttp 24472 29972 "GET /dashboard/ HTTP/1.1" 200 63361
+INFO 2026-01-06 11:49:29,287 basehttp 24472 29972 "GET /expert/pending/ HTTP/1.1" 200 36185
+INFO 2026-01-06 11:49:29,323 basehttp 24472 29972 "GET /media/query_images/image_82.JPG HTTP/1.1" 304 0
+INFO 2026-01-06 11:49:32,523 basehttp 24472 29972 "GET /expert/provide/3/ HTTP/1.1" 200 33076
+INFO 2026-01-06 11:49:40,842 basehttp 24472 29972 "POST /expert/provide/3/ HTTP/1.1" 200 33076
+INFO 2026-01-06 11:50:00,522 basehttp 24472 29972 "GET /expert/provide/3/ HTTP/1.1" 200 33076
+INFO 2026-01-06 11:50:08,332 basehttp 24472 29972 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2026-01-06 11:50:08,340 basehttp 24472 29972 "GET / HTTP/1.1" 200 17613
+INFO 2026-01-06 11:50:23,652 autoreload 24472 26692 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:50:24,901 autoreload 30644 9292 Watching for file changes with StatReloader
+INFO 2026-01-06 11:50:29,241 autoreload 30644 9292 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-01-06 11:50:30,497 autoreload 28116 26492 Watching for file changes with StatReloader
+INFO 2026-01-06 11:51:07,293 basehttp 28116 28904 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2026-01-06 11:51:26,727 auth_backends 28116 28904 Failed attempt #1 for username: priya@123
+INFO 2026-01-06 11:51:27,455 basehttp 28116 28904 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2026-01-06 11:51:27,504 basehttp 28116 28904 "GET /dashboard/ HTTP/1.1" 200 23680
+INFO 2026-01-06 11:51:32,733 basehttp 28116 28904 "GET /inventory/ HTTP/1.1" 200 14914
+INFO 2026-01-06 11:51:35,136 basehttp 28116 28904 "GET /inventory/add/ HTTP/1.1" 200 21214
+INFO 2026-01-06 11:51:58,794 basehttp 28116 28904 "POST /inventory/add/ HTTP/1.1" 302 0
+INFO 2026-01-06 11:51:58,815 basehttp 28116 28904 "GET /inventory/ HTTP/1.1" 200 20917
+INFO 2026-01-06 11:52:16,392 basehttp 28116 28904 "GET /inventory/2/delete/ HTTP/1.1" 200 18767
+INFO 2026-01-06 11:52:20,239 basehttp 28116 28904 "POST /inventory/2/delete/ HTTP/1.1" 302 0
+INFO 2026-01-06 11:52:20,256 basehttp 28116 28904 "GET /inventory/ HTTP/1.1" 200 14914
+WARNING 2026-01-06 11:52:24,006 log 28116 28904 Not Found: /inventory/2/delete/
+WARNING 2026-01-06 11:52:24,007 basehttp 28116 28904 "GET /inventory/2/delete/ HTTP/1.1" 404 4675
+INFO 2026-01-06 11:52:28,287 basehttp 28116 28904 "GET /dashboard/ HTTP/1.1" 200 23680
+INFO 2026-01-06 11:52:34,799 market_service 28116 28904 Attempting to fetch real-time market data
+INFO 2026-01-06 11:52:34,800 market_service 28116 28904 Successfully fetched 10 real-time market prices
+INFO 2026-01-06 11:52:34,900 basehttp 28116 28904 "GET /market/prices/ HTTP/1.1" 200 41731
+INFO 2026-01-06 11:52:35,087 views 28116 28904 Fetching real-time market prices via AJAX
+INFO 2026-01-06 11:52:35,087 market_service 28116 28904 Attempting to fetch real-time market data
+INFO 2026-01-06 11:52:35,089 market_service 28116 28904 Successfully fetched 10 real-time market prices
+INFO 2026-01-06 11:52:35,091 market_service 28116 28904 Attempting to fetch real-time market data
+INFO 2026-01-06 11:52:35,092 market_service 28116 28904 Successfully fetched 10 real-time market prices
+INFO 2026-01-06 11:52:35,093 views 28116 28904 Successfully fetched 10 market prices
+INFO 2026-01-06 11:52:35,097 basehttp 28116 28904 "GET /ajax/market-prices/ HTTP/1.1" 200 2531
+INFO 2026-01-06 11:52:54,412 weather_service 28116 28904 Successfully fetched weather data for coordinates (17.554114, 78.4474739)
+INFO 2026-01-06 11:52:54,448 basehttp 28116 28904 "GET /ajax/weather-by-location/?lat=17.554114&lon=78.4474739 HTTP/1.1" 200 416
+INFO 2026-02-21 11:57:17,903 autoreload 7312 20416 Watching for file changes with StatReloader
+INFO 2026-02-21 11:57:32,261 basehttp 7312 21624 "GET / HTTP/1.1" 200 17613
+WARNING 2026-02-21 11:59:32,683 log 7312 12360 Not Found: /favicon.ico
+WARNING 2026-02-21 11:59:32,685 basehttp 7312 12360 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2026-02-21 12:00:06,418 basehttp 7312 12360 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2026-02-21 12:01:30,105 auth_backends 7312 12360 Failed attempt #1 for username: priya@123
+INFO 2026-02-21 12:01:31,329 basehttp 7312 12360 "POST /auth/login/ HTTP/1.1" 302 0
+ERROR 2026-02-21 12:01:42,993 weather_service 7312 12360 Error fetching weather data for Quthbullapur: HTTPConnectionPool(host='api.openweathermap.org', port=80): Max retries exceeded with url: /data/2.5/weather?q=Quthbullapur&appid=b38afbc193795726083763cb8303718b&units=metric (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x0000024D74D06BA0>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+INFO 2026-02-21 12:01:43,130 basehttp 7312 12360 "GET /dashboard/ HTTP/1.1" 200 24991
+INFO 2026-02-21 12:02:49,038 basehttp 7312 12360 "GET /inventory/ HTTP/1.1" 200 14914
+INFO 2026-03-13 15:09:40,312 autoreload 6352 22116 Watching for file changes with StatReloader
+INFO 2026-03-13 15:09:54,472 basehttp 6352 18704 "GET / HTTP/1.1" 200 17613
+WARNING 2026-03-13 15:09:55,807 log 6352 18704 Not Found: /favicon.ico
+WARNING 2026-03-13 15:09:55,810 basehttp 6352 18704 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2026-03-13 15:09:59,622 basehttp 6352 18704 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2026-03-13 15:10:17,008 auth_backends 6352 18704 Failed attempt #1 for username: priya@123
+INFO 2026-03-13 15:10:18,123 basehttp 6352 18704 "POST /auth/login/ HTTP/1.1" 200 12574
+WARNING 2026-03-13 15:11:57,668 auth_backends 6352 18704 Failed attempt #2 for username: priya@123
+INFO 2026-03-13 15:11:58,797 basehttp 6352 18704 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2026-03-13 15:11:59,076 basehttp 6352 18704 "GET /dashboard/ HTTP/1.1" 200 25536
+INFO 2026-03-13 15:12:09,535 basehttp 6352 18704 "GET /inventory/ HTTP/1.1" 200 14914
+INFO 2026-03-13 15:12:25,697 basehttp 6352 18704 "GET /inventory/add/ HTTP/1.1" 200 21214
+INFO 2026-03-13 15:13:04,718 basehttp 6352 18704 "POST /inventory/add/ HTTP/1.1" 302 0
+INFO 2026-03-13 15:13:04,756 basehttp 6352 18704 "GET /inventory/ HTTP/1.1" 200 20920
+INFO 2026-03-13 15:13:38,012 basehttp 6352 18704 "GET /inventory/3/delete/ HTTP/1.1" 200 18770
+INFO 2026-03-13 15:13:42,110 basehttp 6352 18704 "POST /inventory/3/delete/ HTTP/1.1" 302 0
+INFO 2026-03-13 15:13:42,152 basehttp 6352 18704 "GET /inventory/ HTTP/1.1" 200 14914
+INFO 2026-03-13 15:13:44,162 basehttp 6352 18704 "GET /inventory/add/ HTTP/1.1" 200 21214
+INFO 2026-03-13 15:14:22,458 basehttp 6352 18704 "POST /inventory/add/ HTTP/1.1" 302 0
+INFO 2026-03-13 15:14:22,495 basehttp 6352 18704 "GET /inventory/ HTTP/1.1" 200 20953
+INFO 2026-03-14 14:21:06,019 autoreload 10432 23772 Watching for file changes with StatReloader
+INFO 2026-03-14 14:21:15,600 basehttp 10432 9636 "GET / HTTP/1.1" 200 17613
+WARNING 2026-03-14 14:21:16,497 log 10432 9636 Not Found: /favicon.ico
+WARNING 2026-03-14 14:21:16,499 basehttp 10432 9636 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2026-03-14 14:21:18,432 basehttp 10432 9636 "GET /auth/signup/ HTTP/1.1" 200 15899
+INFO 2026-03-14 14:21:23,396 basehttp 10432 9636 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2026-03-14 14:21:38,579 auth_backends 10432 9636 Failed attempt #1 for username: priya@123
+INFO 2026-03-14 14:21:39,830 basehttp 10432 9636 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2026-03-14 14:21:41,043 basehttp 10432 9636 "GET /dashboard/ HTTP/1.1" 200 25536
+INFO 2026-03-14 14:34:15,906 autoreload 13284 9584 Watching for file changes with StatReloader
+INFO 2026-03-14 14:39:02,493 autoreload 13284 9584 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-03-14 14:39:04,529 autoreload 22336 24292 Watching for file changes with StatReloader
+INFO 2026-03-14 14:39:07,926 autoreload 22336 24292 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-03-14 14:39:09,814 autoreload 16176 12968 Watching for file changes with StatReloader
+INFO 2026-03-14 14:39:26,662 autoreload 16176 12968 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-03-14 14:39:28,450 autoreload 22448 13496 Watching for file changes with StatReloader
+INFO 2026-03-14 14:39:49,027 autoreload 22448 13496 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-03-14 14:39:50,812 autoreload 7116 7800 Watching for file changes with StatReloader
+INFO 2026-03-14 14:40:18,381 autoreload 25536 2160 Watching for file changes with StatReloader
+INFO 2026-03-14 14:42:53,857 autoreload 25536 2160 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-03-14 14:42:56,128 autoreload 10744 19232 Watching for file changes with StatReloader
+INFO 2026-03-14 14:42:58,984 autoreload 10744 19232 C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\core\views.py changed, reloading.
+INFO 2026-03-14 14:43:00,730 autoreload 18884 24044 Watching for file changes with StatReloader
+INFO 2026-03-14 14:43:37,943 autoreload 5860 7000 Watching for file changes with StatReloader
+INFO 2026-03-14 14:50:14,516 autoreload 17568 3136 Watching for file changes with StatReloader
+INFO 2026-03-14 14:50:18,873 basehttp 17568 5976 "GET / HTTP/1.1" 200 17613
+INFO 2026-03-23 11:55:01,912 autoreload 11168 432 Watching for file changes with StatReloader
+INFO 2026-03-23 11:55:12,697 basehttp 11168 4500 "GET / HTTP/1.1" 200 17613
+WARNING 2026-03-23 11:55:14,161 log 11168 4500 Not Found: /favicon.ico
+WARNING 2026-03-23 11:55:14,163 basehttp 11168 4500 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2026-03-23 11:55:16,436 basehttp 11168 4500 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2026-03-23 11:55:34,439 auth_backends 11168 4500 Failed attempt #1 for username: priya@123
+INFO 2026-03-23 11:55:35,772 basehttp 11168 4500 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2026-03-23 11:55:36,065 basehttp 11168 4500 "GET /dashboard/ HTTP/1.1" 200 24748
+INFO 2026-03-23 11:56:04,175 basehttp 11168 4500 "GET /auth/login/ HTTP/1.1" 200 19038
+WARNING 2026-03-23 12:02:24,204 auth_backends 11168 16240 Failed attempt #1 for username: mounika123@
+INFO 2026-03-23 12:02:25,578 basehttp 11168 16240 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2026-03-23 12:02:25,764 basehttp 11168 16240 "GET /dashboard/ HTTP/1.1" 200 63368
+INFO 2026-03-23 12:02:59,509 basehttp 11168 16240 "GET /expert/pending/?urgent=true HTTP/1.1" 200 36192
+INFO 2026-03-23 12:02:59,792 basehttp 11168 22124 "GET /media/query_images/image_273.JPG HTTP/1.1" 200 22121
+INFO 2026-03-23 12:02:59,804 basehttp 11168 16240 "GET /media/query_images/image_82.JPG HTTP/1.1" 200 22889
+INFO 2026-03-23 12:03:08,663 basehttp 11168 16240 "GET /expert/provide/3/ HTTP/1.1" 200 33084
+INFO 2026-03-23 12:03:58,523 basehttp 11168 16240 "POST /expert/provide/3/ HTTP/1.1" 200 33084
+INFO 2026-03-23 12:04:24,406 basehttp 11168 16240 "GET /expert/provide/3/ HTTP/1.1" 200 33084
+INFO 2026-03-23 12:04:33,248 basehttp 11168 16240 "POST /expert/provide/3/ HTTP/1.1" 200 33084
+INFO 2026-03-23 12:04:44,244 basehttp 11168 16240 "GET /expert/pending/ HTTP/1.1" 200 36192
+INFO 2026-03-23 12:05:12,872 basehttp 11168 16240 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2026-03-23 12:05:12,886 basehttp 11168 16240 "GET / HTTP/1.1" 200 17613
+INFO 2026-03-23 12:05:16,252 basehttp 11168 16240 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2026-03-23 12:05:34,133 auth_backends 11168 16240 Failed attempt #1 for username: priya@123
+INFO 2026-03-23 12:05:35,483 basehttp 11168 16240 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2026-03-23 12:05:35,659 basehttp 11168 16240 "GET /dashboard/ HTTP/1.1" 200 24748
+INFO 2026-03-23 12:05:54,929 basehttp 11168 16240 "GET /query/history/ HTTP/1.1" 200 22885
+INFO 2026-03-23 12:06:05,426 basehttp 11168 13592 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2026-03-23 12:06:05,441 basehttp 11168 13592 "GET / HTTP/1.1" 200 17613
+INFO 2026-03-23 12:06:57,488 basehttp 11168 13592 "GET /auth/login/ HTTP/1.1" 200 12175
+INFO 2026-03-23 12:07:29,783 auth_backends 11168 13592 Successful login for user: admin123@gmail.com
+INFO 2026-03-23 12:07:29,795 basehttp 11168 13592 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2026-03-23 12:07:29,992 basehttp 11168 13592 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2026-03-23 12:07:30,511 basehttp 11168 13592 "GET /ajax/admin/users/ HTTP/1.1" 200 3989
+INFO 2026-03-23 12:07:30,559 basehttp 11168 13592 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 30
+INFO 2026-03-24 10:18:37,813 autoreload 26876 18696 Watching for file changes with StatReloader
+INFO 2026-03-24 10:18:45,799 basehttp 26876 23028 "GET / HTTP/1.1" 200 17613
+WARNING 2026-03-24 10:18:46,237 log 26876 23028 Not Found: /favicon.ico
+WARNING 2026-03-24 10:18:46,238 basehttp 26876 23028 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2026-03-24 10:28:29,598 autoreload 16408 20372 Watching for file changes with StatReloader
+INFO 2026-03-24 10:34:51,337 basehttp 16408 18808 "GET / HTTP/1.1" 200 17613
+WARNING 2026-03-24 10:34:53,869 log 16408 4088 Not Found: /favicon.ico
+WARNING 2026-03-24 10:34:53,872 basehttp 16408 4088 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2026-03-24 10:34:59,010 basehttp 16408 11236 "GET /auth/login/ HTTP/1.1" 200 12175
+WARNING 2026-03-24 10:35:31,932 auth_backends 16408 11236 Failed attempt #1 for username: priya@123
+INFO 2026-03-24 10:35:33,449 basehttp 16408 11236 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2026-03-24 10:35:34,735 basehttp 16408 11236 "GET /dashboard/ HTTP/1.1" 200 24722
+INFO 2026-03-24 10:36:01,663 basehttp 16408 13244 "GET /query/3/ HTTP/1.1" 200 22360
+INFO 2026-03-24 10:36:23,925 basehttp 16408 14644 "GET /query/create/ HTTP/1.1" 200 22987
+INFO 2026-03-24 10:36:49,778 basehttp 16408 17216 "GET /ai/diagnose/ HTTP/1.1" 200 30634
+INFO 2026-03-24 10:36:54,921 market_service 16408 17216 Attempting to fetch real-time market data
+INFO 2026-03-24 10:36:54,927 market_service 16408 17216 Successfully fetched 10 real-time market prices
+INFO 2026-03-24 10:36:55,053 basehttp 16408 17216 "GET /market/prices/ HTTP/1.1" 200 41718
+INFO 2026-03-24 10:36:55,547 views 16408 17216 Fetching real-time market prices via AJAX
+INFO 2026-03-24 10:36:55,548 market_service 16408 17216 Attempting to fetch real-time market data
+INFO 2026-03-24 10:36:55,550 market_service 16408 17216 Successfully fetched 10 real-time market prices
+INFO 2026-03-24 10:36:55,551 market_service 16408 17216 Attempting to fetch real-time market data
+INFO 2026-03-24 10:36:55,553 market_service 16408 17216 Successfully fetched 10 real-time market prices
+INFO 2026-03-24 10:36:55,555 views 16408 17216 Successfully fetched 10 market prices
+INFO 2026-03-24 10:36:55,557 basehttp 16408 17216 "GET /ajax/market-prices/ HTTP/1.1" 200 2534
+INFO 2026-03-24 10:37:08,004 basehttp 16408 17216 "GET /inventory/ HTTP/1.1" 200 20205
+INFO 2026-03-24 11:00:56,737 basehttp 16408 2992 "GET / HTTP/1.1" 200 22930
+INFO 2026-03-24 11:12:41,719 basehttp 16408 24560 "GET /ai/diagnose/ HTTP/1.1" 200 30634
+INFO 2026-03-24 11:14:15,514 views 16408 24560 Starting AI diagnosis for image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_82_LzYf33x.JPG
+INFO 2026-03-24 11:14:18,135 utils 16408 24560 Analyzing image: C:\Users\devik\OneDrive\Desktop\Online Farming Route System_U\Online Farming Route System_U\FarmerRoute\media\ai_diagnosis\image_82_LzYf33x.JPG
+WARNING 2026-03-24 11:14:28,151 utils 16408 24560 AI prediction timed out, using fallback analysis
+INFO 2026-03-24 11:14:28,153 utils 16408 24560 Timeout Fallback Prediction: Tomato - Bacterial Spot (confidence: 0.790)
+INFO 2026-03-24 11:14:28,154 views 16408 24560 AI diagnosis completed: Tomato - Bacterial Spot, confidence: 0.79
+INFO 2026-03-24 11:14:28,187 basehttp 16408 24560 "POST /ai/diagnose/ HTTP/1.1" 200 36466
+INFO 2026-03-24 11:14:28,431 basehttp 16408 24560 "GET /media/ai_diagnosis/image_82_LzYf33x.JPG HTTP/1.1" 200 22889
+WARNING 2026-03-24 11:15:17,190 saving_utils 16408 19624 Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+INFO 2026-03-24 11:15:17,234 utils 16408 19624 AI model loaded successfully
+INFO 2026-03-24 11:15:22,044 utils 16408 19624 AI Prediction: Tomato - Septoria Leaf Spot (confidence: 0.925)
+INFO 2026-03-24 11:15:35,020 basehttp 16408 24560 "GET /query/create/ HTTP/1.1" 200 22987
+INFO 2026-03-24 11:15:47,142 basehttp 16408 24560 "GET /ai/diagnose/ HTTP/1.1" 200 30634
+INFO 2026-03-24 11:16:03,267 market_service 16408 24560 Attempting to fetch real-time market data
+INFO 2026-03-24 11:16:03,269 market_service 16408 24560 Successfully fetched 10 real-time market prices
+INFO 2026-03-24 11:16:03,280 basehttp 16408 24560 "GET /market/prices/ HTTP/1.1" 200 41718
+INFO 2026-03-24 11:16:03,792 views 16408 24560 Fetching real-time market prices via AJAX
+INFO 2026-03-24 11:16:03,793 market_service 16408 24560 Attempting to fetch real-time market data
+INFO 2026-03-24 11:16:03,794 market_service 16408 24560 Successfully fetched 10 real-time market prices
+INFO 2026-03-24 11:16:03,795 market_service 16408 24560 Attempting to fetch real-time market data
+INFO 2026-03-24 11:16:03,796 market_service 16408 24560 Successfully fetched 10 real-time market prices
+INFO 2026-03-24 11:16:03,797 views 16408 24560 Successfully fetched 10 market prices
+INFO 2026-03-24 11:16:03,799 basehttp 16408 24560 "GET /ajax/market-prices/ HTTP/1.1" 200 2528
+INFO 2026-03-24 11:17:51,864 basehttp 16408 24560 "GET /inventory/ HTTP/1.1" 200 20205
+INFO 2026-03-24 11:23:29,211 market_service 16408 9148 Attempting to fetch real-time market data
+INFO 2026-03-24 11:23:29,214 market_service 16408 9148 Successfully fetched 10 real-time market prices
+INFO 2026-03-24 11:23:29,225 basehttp 16408 9148 "GET /market/prices/ HTTP/1.1" 200 41726
+INFO 2026-03-24 11:23:29,779 views 16408 9148 Fetching real-time market prices via AJAX
+INFO 2026-03-24 11:23:29,780 market_service 16408 9148 Attempting to fetch real-time market data
+INFO 2026-03-24 11:23:29,782 market_service 16408 9148 Successfully fetched 10 real-time market prices
+INFO 2026-03-24 11:23:29,784 market_service 16408 9148 Attempting to fetch real-time market data
+INFO 2026-03-24 11:23:29,787 market_service 16408 9148 Successfully fetched 10 real-time market prices
+INFO 2026-03-24 11:23:29,788 views 16408 9148 Successfully fetched 10 market prices
+INFO 2026-03-24 11:23:29,791 basehttp 16408 9148 "GET /ajax/market-prices/ HTTP/1.1" 200 2528
+INFO 2026-03-24 11:27:28,691 basehttp 16408 9148 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2026-03-24 11:27:28,709 basehttp 16408 9148 "GET / HTTP/1.1" 200 17613
+INFO 2026-03-24 11:27:34,191 basehttp 16408 9148 "GET /auth/login/ HTTP/1.1" 200 12175
+INFO 2026-03-24 11:28:00,807 auth_backends 16408 9148 Successful login for user: admin123@gmail.com
+INFO 2026-03-24 11:28:00,825 basehttp 16408 9148 "POST /auth/login/ HTTP/1.1" 302 0
+INFO 2026-03-24 11:28:01,064 basehttp 16408 9148 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2026-03-24 11:28:01,736 basehttp 16408 9148 "GET /ajax/admin/users/ HTTP/1.1" 200 3989
+INFO 2026-03-24 11:28:01,796 basehttp 16408 9148 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 30
+INFO 2026-03-24 11:28:25,718 basehttp 16408 9148 "GET /ajax/admin/report/ HTTP/1.1" 200 990
+INFO 2026-03-24 11:28:31,220 basehttp 16408 9148 "GET /admin/ HTTP/1.1" 200 8457
+INFO 2026-03-24 11:28:31,325 basehttp 16408 26504 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2929
+INFO 2026-03-24 11:28:31,328 basehttp 16408 9148 "GET /static/admin/css/base.css HTTP/1.1" 200 21310
+INFO 2026-03-24 11:28:31,330 basehttp 16408 18740 "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2026-03-24 11:28:31,333 basehttp 16408 20688 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2694
+INFO 2026-03-24 11:28:31,341 basehttp 16408 24280 "GET /static/admin/css/responsive.css HTTP/1.1" 200 18559
+INFO 2026-03-24 11:28:31,381 basehttp 16408 24280 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2026-03-24 11:28:31,384 basehttp 16408 26504 "GET /static/admin/img/icon-deletelink.svg HTTP/1.1" 200 392
+INFO 2026-03-24 11:28:31,386 basehttp 16408 9148 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2026-03-24 11:28:31,398 basehttp 16408 20688 "GET /static/admin/js/theme.js HTTP/1.1" 200 1943
+INFO 2026-03-24 11:28:31,402 basehttp 16408 18740 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+INFO 2026-03-24 11:28:55,262 basehttp 16408 18740 "GET /ajax/admin/users/ HTTP/1.1" 200 3989
+INFO 2026-03-24 11:28:55,290 basehttp 16408 18740 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 30
+INFO 2026-03-24 11:29:19,023 basehttp 16408 18740 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2026-03-24 11:29:19,468 basehttp 16408 18740 "GET /ajax/admin/users/ HTTP/1.1" 200 3989
+INFO 2026-03-24 11:29:19,500 basehttp 16408 18740 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 30
+INFO 2026-03-24 11:29:21,949 basehttp 16408 18740 "GET /dashboard/ HTTP/1.1" 200 58834
+INFO 2026-03-24 11:29:22,495 basehttp 16408 18740 "GET /ajax/admin/users/ HTTP/1.1" 200 3989
+INFO 2026-03-24 11:29:22,523 basehttp 16408 18740 "GET /ajax/admin/users/recent/ HTTP/1.1" 200 30
+INFO 2026-03-24 11:29:25,267 basehttp 16408 18740 "POST /auth/logout/ HTTP/1.1" 302 0
+INFO 2026-03-24 11:29:25,286 basehttp 16408 18740 "GET / HTTP/1.1" 200 17613
+INFO 2026-04-18 12:09:02,868 autoreload 6792 22048 Watching for file changes with StatReloader
+INFO 2026-04-18 12:09:18,562 basehttp 6792 12384 "GET / HTTP/1.1" 200 17613
+WARNING 2026-04-18 12:09:55,914 log 6792 24228 Not Found: /favicon.ico
+WARNING 2026-04-18 12:09:55,916 basehttp 6792 24228 "GET /favicon.ico HTTP/1.1" 404 7084
+INFO 2026-04-18 12:23:38,065 basehttp 6792 20116 "GET / HTTP/1.1" 200 17613
+INFO 2026-04-18 12:26:14,823 basehttp 6792 20116 "GET / HTTP/1.1" 200 17613
+INFO 2026-04-18 12:35:12,960 basehttp 6792 22644 "GET /auth/login/ HTTP/1.1" 200 12175
+INFO 2026-04-18 12:35:39,717 basehttp 6792 22644 "GET / HTTP/1.1" 200 17613
+WARNING 2026-04-18 12:35:59,383 auth_backends 6792 22644 Failed attempt #1 for username: priya@123
+INFO 2026-04-18 12:36:00,584 basehttp 6792 22644 "POST /auth/login/ HTTP/1.1" 302 0
+ERROR 2026-04-18 12:36:25,732 weather_service 6792 22644 Error fetching weather data for Quthbullapur: HTTPConnectionPool(host='api.openweathermap.org', port=80): Max retries exceeded with url: /data/2.5/weather?q=Quthbullapur&appid=b38afbc193795726083763cb8303718b&units=metric (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x0000017B66AA6BA0>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+INFO 2026-04-18 12:36:25,932 basehttp 6792 22644 - Broken pipe from ('127.0.0.1', 52004)
+ERROR 2026-04-18 12:36:26,784 weather_service 6792 22096 Error fetching weather data for Quthbullapur: HTTPConnectionPool(host='api.openweathermap.org', port=80): Max retries exceeded with url: /data/2.5/weather?q=Quthbullapur&appid=b38afbc193795726083763cb8303718b&units=metric (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x0000017B67065F90>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+INFO 2026-04-18 12:36:26,812 basehttp 6792 22096 "GET /dashboard/ HTTP/1.1" 200 24991
+INFO 2026-11-28 11:19:02,232 autoreload 25460 7028 Watching for file changes with StatReloader
+INFO 2026-11-28 11:19:07,998 basehttp 25460 20104 "GET / HTTP/1.1" 200 17613
+WARNING 2026-11-28 11:19:10,986 log 25460 20104 Not Found: /favicon.ico
+WARNING 2026-11-28 11:19:10,988 basehttp 25460 20104 "GET /favicon.ico HTTP/1.1" 404 7084

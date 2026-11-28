@@ -1,0 +1,311 @@
+{% extends 'base.html' %}
+{% block title %}{{ page_title }} | Kisan Mitra{% endblock %}
+
+{% block content %}
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <!-- Header -->
+    <div class="mb-8">
+        <h1 class="font-heading font-bold text-3xl text-gray-900">{{ page_title }}</h1>
+        <p class="text-gray-600 mt-2">Welcome back, {{ user.get_full_name|default:user.username }}!</p>
+    </div>
+    
+    <!-- Stats Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+        <!-- Total Queries -->
+        <div class="bg-white rounded-lg shadow p-6">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Total Queries</p>
+                    <p class="text-3xl font-bold text-gray-900">{{ recent_queries|length }}</p>
+                </div>
+                <div class="bg-blue-100 rounded-full p-3">
+                    <i class="fas fa-question-circle text-blue-600 text-xl"></i>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Pending Queries -->
+        <div class="bg-white rounded-lg shadow p-6">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Pending</p>
+                    <p class="text-3xl font-bold text-yellow-600">{{ pending_queries_count }}</p>
+                </div>
+                <div class="bg-yellow-100 rounded-full p-3">
+                    <i class="fas fa-clock text-yellow-600 text-xl"></i>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Answered Queries -->
+        <div class="bg-white rounded-lg shadow p-6">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">Answered</p>
+                    <p class="text-3xl font-bold text-green-600">{{ answered_queries_count }}</p>
+                </div>
+                <div class="bg-green-100 rounded-full p-3">
+                    <i class="fas fa-check-circle text-green-600 text-xl"></i>
+                </div>
+            </div>
+        </div>
+        
+        <!-- AI Diagnoses -->
+        <div class="bg-white rounded-lg shadow p-6">
+            <div class="flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-medium text-gray-600">AI Diagnoses</p>
+                    <p class="text-3xl font-bold text-purple-600">{{ ai_diagnoses_count }}</p>
+                </div>
+                <div class="bg-purple-100 rounded-full p-3">
+                    <i class="fas fa-brain text-purple-600 text-xl"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Weather Widget -->
+    {% if weather_data %}
+    <div class="bg-gradient-to-r from-blue-500 to-blue-600 rounded-lg shadow-lg mb-8 text-white overflow-hidden">
+        <div class="p-6">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h2 class="font-heading font-semibold text-xl mb-2">🌤️ Today's Weather - आज का मौसम</h2>
+                    <p class="text-blue-100 mb-4">{{ weather_data.city }}, {{ weather_data.country }}</p>
+                </div>
+                <div class="text-right">
+                    <div class="text-4xl mb-2">{{ weather_icon }}</div>
+                    <div class="text-3xl font-bold">{{ weather_data.temperature }}°C</div>
+                    <div class="text-blue-200 text-sm">{{ weather_data.description|title }}</div>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mt-6 pt-6 border-t border-blue-400">
+                <div class="text-center">
+                    <div class="text-blue-200 text-sm">Wind Speed</div>
+                    <div class="font-semibold">{{ weather_data.wind_speed }} m/s</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-blue-200 text-sm">Humidity</div>
+                    <div class="font-semibold">{{ weather_data.humidity }}%</div>
+                </div>
+                <div class="text-center md:block hidden">
+                    <div class="text-blue-200 text-sm">Condition</div>
+                    <div class="font-semibold">{{ weather_data.condition }}</div>
+                </div>
+            </div>
+            
+            {% if weather_advice %}
+            <div class="mt-6 pt-6 border-t border-blue-400">
+                <h3 class="font-semibold text-lg mb-3">🌾 Farming Advice - कृषि सलाह</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    {% for advice in weather_advice %}
+                    <div class="bg-blue-400 bg-opacity-30 rounded-lg p-3">
+                        <p class="text-sm">{{ advice }}</p>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    {% elif user.city %}
+    <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-8">
+        <div class="flex">
+            <div class="flex-shrink-0">
+                <svg class="h-5 w-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                </svg>
+            </div>
+            <div class="ml-3">
+                <h3 class="text-sm font-medium text-yellow-800">Weather data unavailable</h3>
+                <p class="text-sm text-yellow-700 mt-1">
+                    Unable to fetch weather data for {{ user.city }}. Please check your internet connection or try again later.
+                </p>
+            </div>
+        </div>
+    </div>
+    {% else %}
+    <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 mb-8">
+        <div class="flex">
+            <div class="flex-shrink-0">
+                <svg class="h-5 w-5 text-blue-400" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd" />
+                </svg>
+            </div>
+            <div class="ml-3">
+                <h3 class="text-sm font-medium text-blue-800">Get Weather Updates</h3>
+                <p class="text-sm text-blue-700 mt-1">
+                    Add your city to your profile to receive personalized weather advice for farming.
+                </p>
+                <a href="{% url 'core:update_profile' %}" class="mt-2 inline-block text-sm font-medium text-blue-600 hover:text-blue-800">
+                    Update Profile →
+                </a>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- User Badges -->
+    {% if user_badges %}
+    <div class="bg-white rounded-lg shadow mb-8">
+        <div class="px-6 py-4 border-b border-gray-200">
+            <h2 class="font-heading font-semibold text-lg text-gray-900">🏆 Your Badges - आपके बैज</h2>
+        </div>
+        <div class="p-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                {% for badge_key in user_badges %}
+                    {% if badge_key in badges %}
+                    <div class="text-center p-4 bg-gradient-to-b from-yellow-50 to-yellow-100 rounded-lg border border-yellow-200">
+                        <div class="text-3xl mb-2">{{ badges.badge_key.icon }}</div>
+                        <h3 class="font-semibold text-sm text-gray-900">{{ badges.badge_key.name }}</h3>
+                        <p class="text-xs text-gray-600 mt-1">{{ badges.badge_key.description }}</p>
+                    </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    {% endif %}
+    
+    <!-- Quick Actions -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+        <!-- Ask Expert -->
+        <div class="bg-gradient-to-r from-kisan-green to-green-600 rounded-lg shadow-lg p-6 text-white">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h3 class="font-heading font-semibold text-lg mb-2">Krishi Salah</h3>
+                    <p class="text-green-100 mb-4">Get expert advice</p>
+                    <a href="{% url 'core:create_query' %}" class="bg-white text-kisan-green px-4 py-2 rounded-md font-medium hover:bg-gray-100 transition duration-300 text-sm">
+                        Ask Expert
+                    </a>
+                </div>
+                <i class="fas fa-user-md text-3xl text-green-200"></i>
+            </div>
+        </div>
+        
+        <!-- AI Diagnosis -->
+        <div class="bg-gradient-to-r from-purple-500 to-purple-600 rounded-lg shadow-lg p-6 text-white">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h3 class="font-heading font-semibold text-lg mb-2">Fasal Rakshak</h3>
+                    <p class="text-purple-100 mb-4">AI diagnosis</p>
+                    <a href="{% url 'core:ai_diagnose' %}" class="bg-white text-purple-600 px-4 py-2 rounded-md font-medium hover:bg-gray-100 transition duration-300 text-sm">
+                        Diagnose Now
+                    </a>
+                </div>
+                <i class="fas fa-brain text-3xl text-purple-200"></i>
+            </div>
+        </div>
+        
+        <!-- Market Prices -->
+        <div class="bg-gradient-to-r from-orange-500 to-orange-600 rounded-lg shadow-lg p-6 text-white">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h3 class="font-heading font-semibold text-lg mb-2">Mandi Bhav</h3>
+                    <p class="text-orange-100 mb-4">Market prices</p>
+                    <a href="{% url 'core:market_prices' %}" class="bg-white text-orange-600 px-4 py-2 rounded-md font-medium hover:bg-gray-100 transition duration-300 text-sm">
+                        View Prices
+                    </a>
+                </div>
+                <i class="fas fa-chart-line text-3xl text-orange-200"></i>
+            </div>
+        </div>
+        
+        <!-- Inventory -->
+        <div class="bg-gradient-to-r from-teal-500 to-teal-600 rounded-lg shadow-lg p-6 text-white">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h3 class="font-heading font-semibold text-lg mb-2">Mera Stock</h3>
+                    <p class="text-teal-100 mb-4">Manage inventory</p>
+                    <a href="{% url 'core:inventory_list' %}" class="bg-white text-teal-600 px-4 py-2 rounded-md font-medium hover:bg-gray-100 transition duration-300 text-sm">
+                        View Stock
+                    </a>
+                </div>
+                <i class="fas fa-boxes text-3xl text-teal-200"></i>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Recent Activity -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Recent Queries -->
+        <div class="bg-white rounded-lg shadow">
+            <div class="px-6 py-4 border-b border-gray-200">
+                <h2 class="font-heading font-semibold text-lg text-gray-900">Recent Queries - हाल के सवाल</h2>
+            </div>
+            <div class="p-6">
+                {% if recent_queries %}
+                    <div class="space-y-4">
+                        {% for query in recent_queries %}
+                            <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
+                                <div class="flex-1">
+                                    <h3 class="font-medium text-gray-900">{{ query.title|truncatechars:40 }}</h3>
+                                    <p class="text-sm text-gray-600">{{ query.created_at|date:"M d, Y" }}</p>
+                                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium
+                                        {% if query.status == 'pending' %}bg-yellow-100 text-yellow-800
+                                        {% elif query.status == 'answered' %}bg-green-100 text-green-800
+                                        {% else %}bg-gray-100 text-gray-800{% endif %}">
+                                        {{ query.get_status_display }}
+                                    </span>
+                                </div>
+                                <a href="{% url 'core:query_detail' query.pk %}" class="text-kisan-green hover:text-green-700">
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        {% endfor %}
+                    </div>
+                    <div class="mt-4 text-center">
+                        <a href="{% url 'core:query_history' %}" class="text-kisan-green hover:text-green-700 font-medium">
+                            View All Queries →
+                        </a>
+                    </div>
+                {% else %}
+                    <div class="text-center py-8">
+                        <i class="fas fa-question-circle text-4xl text-gray-300 mb-4"></i>
+                        <p class="text-gray-600">No queries yet. Start by asking your first question!</p>
+                        <a href="{% url 'core:create_query' %}" class="mt-4 inline-block bg-kisan-green text-white px-4 py-2 rounded-md font-medium hover:bg-green-700 transition duration-300">
+                            Ask Your First Question
+                        </a>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+        
+        <!-- Notifications -->
+        <div class="bg-white rounded-lg shadow">
+            <div class="px-6 py-4 border-b border-gray-200">
+                <h2 class="font-heading font-semibold text-lg text-gray-900">Notifications - सूचनाएं</h2>
+            </div>
+            <div class="p-6">
+                {% if unread_notifications %}
+                    <div class="space-y-4">
+                        {% for notification in unread_notifications %}
+                            <div class="flex items-start space-x-3 p-3 bg-blue-50 rounded-lg">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-bell text-blue-500"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="font-medium text-gray-900">{{ notification.title }}</h4>
+                                    <p class="text-sm text-gray-600">{{ notification.message|truncatechars:80 }}</p>
+                                    <p class="text-xs text-gray-500 mt-1">{{ notification.created_at|timesince }} ago</p>
+                                </div>
+                            </div>
+                        {% endfor %}
+                    </div>
+                    <div class="mt-4 text-center">
+                        <a href="{% url 'core:notification_list' %}" class="text-kisan-green hover:text-green-700 font-medium">
+                            View All Notifications →
+                        </a>
+                    </div>
+                {% else %}
+                    <div class="text-center py-8">
+                        <i class="fas fa-bell-slash text-4xl text-gray-300 mb-4"></i>
+                        <p class="text-gray-600">No new notifications</p>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
