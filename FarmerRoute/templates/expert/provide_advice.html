@@ -87,7 +87,7 @@
                         <div class="flex items-center text-gray-600">
                             <i class="fas fa-seedling mr-2 text-green-600"></i>
                             <span class="font-medium">Crop:</span>
-                            <span class="ml-1 font-semibold">{{ query.crop_type|title }}</span>
+                            <span class="ml-1 font-semibold">{{ query.title }}</span>
                         </div>
                         <div class="flex items-center text-gray-600">
                             <i class="fas fa-map-marker-alt mr-2 text-red-600"></i>
@@ -112,7 +112,7 @@
                             <i class="fas fa-stethoscope mr-2 text-purple-600"></i>
                             Symptoms & Description:
                         </h4>
-                        <p class="text-gray-700 leading-relaxed whitespace-pre-line">{{ query.symptoms }}</p>
+                        <p class="text-gray-700 leading-relaxed whitespace-pre-line">{{ query.description }}</p>
                     </div>
                     
                     <!-- Images -->
@@ -211,19 +211,19 @@
                         
                         <!-- Advice Content -->
                         <div>
-                            <label for="{{ form.advice_text.id_for_label }}" class="block text-sm font-medium text-gray-700 mb-2">
+                            <label for="{{ form.content.id_for_label }}" class="block text-sm font-medium text-gray-700 mb-2">
                                 <i class="fas fa-comment-medical mr-1 text-kisan-green"></i>
                                 Detailed Advice *
                             </label>
-                            <textarea name="{{ form.advice_text.name }}" 
-                                      id="{{ form.advice_text.id_for_label }}"
+                            <textarea name="{{ form.content.name }}" 
+                                      id="{{ form.content.id_for_label }}"
                                       rows="8"
                                       placeholder="Provide detailed advice including:&#10;• Diagnosis of the problem&#10;• Treatment recommendations&#10;• Preventive measures&#10;• Follow-up actions&#10;• Any safety precautions"
                                       class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-kisan-green focus:border-transparent resize-vertical"
-                                      required>{{ form.advice_text.value|default_if_none:'' }}</textarea>
-                            {% if form.advice_text.errors %}
+                                      required>{{ form.content.value|default_if_none:'' }}</textarea>
+                            {% if form.content.errors %}
                                 <div class="mt-1 text-sm text-red-600">
-                                    {% for error in form.advice_text.errors %}
+                                    {% for error in form.content.errors %}
                                         <p>{{ error }}</p>
                                     {% endfor %}
                                 </div>
@@ -257,6 +257,14 @@
                         </div>
                         
                         <!-- Urgency Level -->
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Confidence Level</label>
+                            {{ form.confidence_level }}
+                        </div>
+                        {% if form.errors %}
+                            <div class="text-red-600 text-sm">{{ form.errors }}</div>
+                        {% endif %}
+                        
                         <div>
                             <label class="block text-sm font-medium text-gray-700 mb-2">
                                 <i class="fas fa-exclamation-triangle mr-1 text-amber-600"></i>
@@ -387,7 +395,7 @@ function saveDraft() {
 }
 
 function previewAdvice() {
-    const adviceText = document.querySelector('textarea[name="advice_text"]').value;
+    const adviceText = document.querySelector('textarea[name="content"]').value;
     const additionalNotes = document.querySelector('textarea[name="additional_notes"]').value;
     
     const previewWindow = window.open('', '_blank', 'width=600,height=400');
@@ -416,7 +424,7 @@ function previewAdvice() {
 
 // Auto-save draft every 2 minutes
 setInterval(() => {
-    const adviceText = document.querySelector('textarea[name="advice_text"]').value;
+    const adviceText = document.querySelector('textarea[name="content"]').value;
     if (adviceText.trim().length > 50) {
         saveDraft();
     }
@@ -430,7 +438,7 @@ document.getElementById('imageModal').addEventListener('click', function(e) {
 });
 
 // Character count for advice text
-const adviceTextarea = document.querySelector('textarea[name="advice_text"]');
+const adviceTextarea = document.querySelector('textarea[name="content"]');
 const charCount = document.createElement('div');
 charCount.className = 'text-sm text-gray-500 mt-1';
 adviceTextarea.parentElement.appendChild(charCount);

@@ -5,7 +5,7 @@ import os
 import csv
 import json
 import logging
-from datetime import datetime
+from datetime import datetime, timedelta
 from django.shortcuts import render, redirect, get_object_or_404
 from django.http import HttpResponse, JsonResponse, Http404
 from django.contrib.auth import login
@@ -346,6 +346,11 @@ class PendingQueriesView(LoginRequiredMixin, UserPassesTestMixin, ListView):
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         context['page_title'] = 'Pending Queries - लंबित प्रश्न'
+        pending = Query.objects.filter(status='pending')
+        now = timezone.now()
+        context['pending_count'] = pending.count()
+        context['urgent_count'] = pending.filter(created_at__lt=now - timedelta(hours=48)).count()
+        context['today_count'] = pending.filter(created_at__date=timezone.localdate()).count()
         return context
 
 
@@ -356,6 +361,7 @@ class ProvideAdviceView(LoginRequiredMixin, UserPassesTestMixin, CreateView):
     model = Advice
     form_class = AdviceForm
     template_name = 'expert/provide_advice.html'
+    success_url = reverse_lazy('core:pending_queries')
     
     def test_func(self):
         return self.request.user.is_expert
