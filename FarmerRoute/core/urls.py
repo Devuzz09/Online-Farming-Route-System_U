@@ -78,6 +78,7 @@ misc_urlpatterns = [
     path('ajax/admin/users/bulk-action/', views.admin_bulk_user_action, name='admin_bulk_user_action'),
     path('ajax/admin/users/<int:user_id>/', views.get_user_details_ajax, name='admin_user_details_ajax'),
     path('ajax/admin/contacts/export/', views.export_contacts, name='export_contacts'),
+    path('contacts/experts/', views.expert_contacts, name='expert_contacts'),
     path('ajax/admin/report/', views.admin_user_report, name='admin_user_report'),
 ]
 

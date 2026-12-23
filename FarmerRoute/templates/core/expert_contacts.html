@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="max-w-5xl mx-auto px-4 py-8">
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+        <h1 class="font-heading font-bold text-3xl text-gray-900">Expert Contacts - विशेषज्ञ संपर्क</h1>
+        <a href="{% url 'core:expert_contacts' %}?download=csv" class="bg-kisan-green text-white px-4 py-2 rounded-md font-medium">
+            <i class="fas fa-download mr-1"></i>Export Contacts
+        </a>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {% for expert in experts %}
+            <div class="bg-white rounded-lg shadow p-5">
+                <h2 class="font-semibold text-lg text-gray-900">{{ expert.get_full_name|default:expert.username }}</h2>
+                <p class="text-sm text-gray-600 mb-3">{{ expert.city|default:"Location not specified" }}</p>
+                {% if expert.phone_number %}
+                    <p><a class="text-green-700" href="tel:{{ expert.phone_number }}"><i class="fas fa-phone mr-2"></i>{{ expert.phone_number }}</a></p>
+                {% endif %}
+                {% if expert.email %}
+                    <p><a class="text-blue-700" href="mailto:{{ expert.email }}"><i class="fas fa-envelope mr-2"></i>{{ expert.email }}</a></p>
+                {% endif %}
+            </div>
+        {% empty %}
+            <p class="text-gray-600">No experts are available yet.</p>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

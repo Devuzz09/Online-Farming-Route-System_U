@@ -1492,6 +1492,35 @@ def export_contacts(request):
     return response
 
 
+def expert_contacts(request):
+    """
+    Show active experts' contact details to farmers, with CSV download.
+    """
+    if not (request.user.is_authenticated and (request.user.is_farmer or request.user.is_staff)):
+        return HttpResponse('Unauthorized', status=403)
+
+    experts = User.objects.filter(user_type='expert', is_active=True).order_by('first_name', 'username')
+
+    if request.GET.get('download') == 'csv':
+        def safe(value):
+            value = str(value or '')
+            return "'" + value if value.startswith(('=', '+', '-', '@', '\t', '\r')) else value
+
+        response = HttpResponse(content_type='text/csv; charset=utf-8')
+        response['Content-Disposition'] = 'attachment; filename="expert_contacts.csv"'
+        response.write('\ufeff')
+        writer = csv.writer(response)
+        writer.writerow(['Name', 'Email', 'Phone', 'City'])
+        for expert in experts:
+            writer.writerow([safe(v) for v in (
+                expert.get_full_name() or expert.username,
+                expert.email, expert.phone_number, expert.city)])
+        return response
+
+    return render(request, 'core/expert_contacts.html',
+                  {'experts': experts, 'page_title': 'Expert Contacts'})
+
+
 def admin_user_report(request):
     """
     Generate a CSV report of all users for admin dashboard.
