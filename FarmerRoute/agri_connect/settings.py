@@ -266,3 +266,8 @@ LOGGING = {
 # https://docs.djangoproject.com/en/4.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+# GitHub Codespaces serves the site from a *.app.github.dev address
+if os.environ.get('CODESPACES') == 'true':
+    ALLOWED_HOSTS += ['.app.github.dev']
+    CSRF_TRUSTED_ORIGINS = ['https://*.app.github.dev', 'https://localhost:8000']

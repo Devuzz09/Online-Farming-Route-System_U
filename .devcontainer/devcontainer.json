@@ -1,0 +1,8 @@
+{
+    "name": "Kisan Mitra",
+    "image": "mcr.microsoft.com/devcontainers/python:3.12",
+    "forwardPorts": [8000],
+    "portsAttributes": { "8000": { "label": "Kisan Mitra", "onAutoForward": "openBrowser" } },
+    "postCreateCommand": "cd FarmerRoute && pip install -r requirements.txt && python manage.py migrate",
+    "postAttachCommand": "cd FarmerRoute && python manage.py runserver"
+}
