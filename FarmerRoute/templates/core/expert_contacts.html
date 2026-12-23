@@ -10,7 +10,7 @@
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
         {% for expert in experts %}
-            <div class="bg-white rounded-lg shadow p-5">
+            <div class="bg-white rounded-lg shadow p-5 notranslate" translate="no">
                 <h2 class="font-semibold text-lg text-gray-900">{{ expert.get_full_name|default:expert.username }}</h2>
                 <p class="text-sm text-gray-600 mb-3">{{ expert.city|default:"Location not specified" }}</p>
                 {% if expert.phone_number %}
