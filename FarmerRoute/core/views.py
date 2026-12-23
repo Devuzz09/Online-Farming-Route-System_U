@@ -1458,6 +1458,40 @@ def get_admin_users_ajax(request):
 
     return JsonResponse({'success': True, 'users': users})
 
+def export_contacts(request):
+    """
+    Download user contact details as CSV (admin only).
+    """
+    if not request.user.is_staff:
+        return HttpResponse('Unauthorized', status=403)
+
+    def safe(value):
+        # Stop spreadsheet programs from running a value as a formula
+        value = str(value or '')
+        return "'" + value if value.startswith(('=', '+', '-', '@', '\t', '\r')) else value
+
+    users = User.objects.all().order_by('first_name', 'username')
+    user_type = request.GET.get('type')
+    if user_type in ('farmer', 'expert'):
+        users = users.filter(user_type=user_type)
+
+    response = HttpResponse(content_type='text/csv; charset=utf-8')
+    response['Content-Disposition'] = 'attachment; filename="contacts.csv"'
+    response.write('\ufeff')  # lets Excel read Hindi and other scripts correctly
+
+    writer = csv.writer(response)
+    writer.writerow(['Name', 'Email', 'Phone', 'Type', 'City'])
+    for user in users:
+        writer.writerow([safe(v) for v in (
+            user.get_full_name() or user.username,
+            user.email,
+            user.phone_number,
+            user.get_user_type_display(),
+            user.city,
+        )])
+    return response
+
+
 def admin_user_report(request):
     """
     Generate a CSV report of all users for admin dashboard.

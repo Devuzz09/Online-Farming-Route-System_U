@@ -302,7 +302,7 @@
                         <!-- Action Buttons -->
                         <div class="flex items-center justify-between pt-6 border-t border-gray-200">
                             <div class="flex items-center space-x-4">
-                                <button type="button" onclick="saveDraft()" 
+                                <button type="button" onclick="saveDraft(false)" 
                                         class="border border-gray-300 text-gray-700 px-6 py-3 rounded-md font-medium hover:bg-gray-50 transition duration-300">
                                     <i class="fas fa-save mr-2"></i>
                                     Save Draft
@@ -373,25 +373,16 @@ function closeImageModal() {
     document.getElementById('imageModal').classList.add('hidden');
 }
 
-function saveDraft() {
-    const formData = new FormData(document.querySelector('form'));
-    formData.append('action', 'save_draft');
-    
-    fetch(window.location.href, {
-        method: 'POST',
-        body: formData,
-        headers: {
-            'X-CSRFToken': document.querySelector('[name=csrfmiddlewaretoken]').value,
-        },
-    })
-    .then(response => response.json())
-    .then(data => {
-        if (data.success) {
-            alert('Draft saved successfully!');
-        } else {
-            alert('Error saving draft');
-        }
-    });
+// Drafts stay in this browser only; nothing is sent until "Send Advice"
+const draftKey = 'advice-draft-{{ user.id }}-{{ query.id }}';
+
+function saveDraft(silent) {
+    try {
+        localStorage.setItem(draftKey, document.querySelector('textarea[name="content"]').value);
+        if (!silent) alert('Draft saved on this computer. It has not been sent.');
+    } catch (e) {
+        if (!silent) alert('Could not save the draft.');
+    }
 }
 
 function previewAdvice() {
@@ -426,7 +417,7 @@ function previewAdvice() {
 setInterval(() => {
     const adviceText = document.querySelector('textarea[name="content"]').value;
     if (adviceText.trim().length > 50) {
-        saveDraft();
+        saveDraft(true);
     }
 }, 120000);
 
@@ -436,6 +427,13 @@ document.getElementById('imageModal').addEventListener('click', function(e) {
         closeImageModal();
     }
 });
+
+// Restore a saved draft
+try {
+    const saved = localStorage.getItem(draftKey);
+    const box = document.querySelector('textarea[name="content"]');
+    if (saved && !box.value) box.value = saved;
+} catch (e) {}
 
 // Character count for advice text
 const adviceTextarea = document.querySelector('textarea[name="content"]');
