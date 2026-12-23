@@ -205,8 +205,14 @@ class InventoryItemForm(forms.ModelForm):
     """
     class Meta:
         model = InventoryItem
-        fields = ['name', 'quantity', 'unit', 'category']
+        fields = ['name', 'quantity', 'unit', 'category', 'min_quantity']
         widgets = {
+            'min_quantity': forms.NumberInput(attrs={
+                'class': 'w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500',
+                'placeholder': 'e.g., 10',
+                'step': '0.01',
+                'min': '0'
+            }),
             'name': forms.TextInput(attrs={
                 'class': 'w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500',
                 'placeholder': 'Enter item name'
@@ -224,6 +230,9 @@ class InventoryItemForm(forms.ModelForm):
                 'class': 'w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500'
             })
         }
+
+    def clean_min_quantity(self):
+        return self.cleaned_data.get('min_quantity') or 0
 
 
 class RatingForm(forms.ModelForm):

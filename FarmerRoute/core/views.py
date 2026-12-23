@@ -973,11 +973,51 @@ class InventoryListView(LoginRequiredMixin, UserPassesTestMixin, ListView):
         return self.request.user.is_farmer
     
     def get_queryset(self):
-        return InventoryItem.objects.filter(user=self.request.user)
+        items = InventoryItem.objects.filter(user=self.request.user)
+        search = self.request.GET.get('q', '').strip()
+        category = self.request.GET.get('category', '')
+        if search:
+            items = items.filter(name__icontains=search)
+        if category:
+            items = items.filter(category=category)
+        return items
+
+    def get(self, request, *args, **kwargs):
+        if request.GET.get('download') != 'csv':
+            return super().get(request, *args, **kwargs)
+
+        def safe(value):
+            value = str(value or '')
+            return "'" + value if value.startswith(('=', '+', '-', '@', '\t', '\r')) else value
+
+        response = HttpResponse(content_type='text/csv; charset=utf-8')
+        response['Content-Disposition'] = 'attachment; filename="my_stock.csv"'
+        response.write('\ufeff')
+        writer = csv.writer(response)
+        writer.writerow(['Item', 'Quantity', 'Unit', 'Category', 'Low stock limit', 'Status'])
+        for item in self.get_queryset():
+            writer.writerow([
+                safe(item.name), item.quantity, safe(item.unit), item.get_category_display(),
+                item.min_quantity, 'Low' if item.is_low else 'OK'])
+        return response
     
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         context['page_title'] = 'Mera Stock - मेरा स्टॉक'
+        items = InventoryItem.objects.filter(user=self.request.user)
+        context['has_items'] = items.exists()
+        context['category_counts'] = {
+            key: items.filter(category=key).count()
+            for key in ('seeds', 'fertilizers', 'pesticides', 'tools')
+        }
+        context['low_items'] = [item for item in items if item.is_low]
+        context['categories'] = InventoryItem._meta.get_field('category').choices
+        context['search'] = self.request.GET.get('q', '').strip()
+        context['selected_category'] = self.request.GET.get('category', '')
+        params = self.request.GET.copy()
+        params.pop('page', None)
+        params.pop('download', None)
+        context['filter_query'] = params.urlencode()
         return context
 
 

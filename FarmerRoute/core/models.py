@@ -343,6 +343,13 @@ class InventoryItem(models.Model):
         max_length=20, 
         help_text="Unit of measurement (e.g., kg, liters, bags)"
     )
+    min_quantity = models.DecimalField(
+        max_digits=10,
+        decimal_places=2,
+        default=0,
+        blank=True,
+        verbose_name='Low stock limit',
+    )
     category = models.CharField(
         max_length=50,
         choices=[
@@ -363,3 +370,7 @@ class InventoryItem(models.Model):
     
     def __str__(self):
         return f"{self.name} - {self.quantity} {self.unit}"
+
+    @property
+    def is_low(self):
+        return self.min_quantity > 0 and self.quantity <= self.min_quantity
