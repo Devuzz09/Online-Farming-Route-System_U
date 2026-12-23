@@ -193,6 +193,7 @@
                     </div>
                     <div class="advice-content">
                         {{ advice.content|linebreaks }}
+{% include "partials/advice_extra.html" %}
                     </div>
                     <div style="margin-top: 10px; font-size: 12px; color: #666;">
                         Provided on {{ advice.created_at|date:"F d, Y" }} at {{ advice.created_at|time:"g:i A" }}

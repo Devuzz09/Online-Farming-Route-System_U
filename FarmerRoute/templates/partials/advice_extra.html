@@ -1,0 +1,6 @@
+<div class="mt-3 text-sm text-gray-700 space-y-1">
+    {% if advice.treatment_category %}<p><strong>Treatment:</strong> {{ advice.get_treatment_category_display }}</p>{% endif %}
+    {% if advice.urgency_level %}<p><strong>Urgency:</strong> {{ advice.get_urgency_level_display }}</p>{% endif %}
+    {% if advice.follow_up_required %}<p><strong>Follow-up required after treatment</strong></p>{% endif %}
+    {% if advice.additional_notes %}<p class="whitespace-pre-line"><strong>Additional notes:</strong> {{ advice.additional_notes }}</p>{% endif %}
+</div>

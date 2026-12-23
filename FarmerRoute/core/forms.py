@@ -139,7 +139,8 @@ class AdviceForm(forms.ModelForm):
     """
     class Meta:
         model = Advice
-        fields = ['content', 'confidence_level']
+        fields = ['content', 'confidence_level', 'treatment_category',
+                  'urgency_level', 'follow_up_required', 'additional_notes']
         widgets = {
             'content': forms.Textarea(attrs={
                 'class': 'w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500',

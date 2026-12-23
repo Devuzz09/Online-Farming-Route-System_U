@@ -149,6 +149,29 @@ class Advice(models.Model):
         default='medium',
         help_text='Expert confidence in the advice'
     )
+    treatment_category = models.CharField(
+        max_length=12,
+        blank=True,
+        choices=[
+            ('chemical', 'Chemical Treatment'),
+            ('organic', 'Organic Treatment'),
+            ('biological', 'Biological Control'),
+            ('integrated', 'Integrated Approach'),
+        ],
+    )
+    urgency_level = models.CharField(
+        max_length=10,
+        blank=True,
+        default='medium',
+        choices=[
+            ('low', 'Low - Apply treatment when convenient'),
+            ('medium', 'Medium - Apply within a week'),
+            ('high', 'High - Apply within 2-3 days'),
+            ('critical', 'Critical - Apply immediately'),
+        ],
+    )
+    follow_up_required = models.BooleanField(default=False)
+    additional_notes = models.TextField(blank=True)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
     
