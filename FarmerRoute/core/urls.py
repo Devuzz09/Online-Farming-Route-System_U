@@ -45,6 +45,7 @@ query_urlpatterns = [
 expert_urlpatterns = [
     path('pending/', views.PendingQueriesView.as_view(), name='pending_queries'),
     path('provide/<int:query_id>/', views.ProvideAdviceView.as_view(), name='provide_advice'),
+    path('mark-urgent/<int:query_id>/', views.mark_urgent, name='mark_urgent'),
     path('my-advice/', views.MyAdviceView.as_view(), name='my_advice'),
     path('leaderboard/', views.ExpertLeaderboardView.as_view(), name='expert_leaderboard'),
     path('weather-insights/', views.ExpertWeatherInsightsView.as_view(), name='expert_weather_insights'),
@@ -78,6 +79,8 @@ misc_urlpatterns = [
     path('ajax/admin/users/bulk-action/', views.admin_bulk_user_action, name='admin_bulk_user_action'),
     path('ajax/admin/users/<int:user_id>/', views.get_user_details_ajax, name='admin_user_details_ajax'),
     path('ajax/admin/contacts/export/', views.export_contacts, name='export_contacts'),
+    path('schemes/', views.schemes, name='schemes'),
+    path('crop-calendar/', views.crop_calendar, name='crop_calendar'),
     path('contacts/experts/', views.expert_contacts, name='expert_contacts'),
     path('ajax/admin/report/', views.admin_user_report, name='admin_user_report'),
 ]

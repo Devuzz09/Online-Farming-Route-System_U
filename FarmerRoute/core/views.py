@@ -30,7 +30,7 @@ from django.core.paginator import Paginator
 from django.template.loader import render_to_string
 from django.utils import timezone
 
-from .models import User, Query, Advice, AIDisease, Notification, InventoryItem, Rating
+from .models import User, Query, Advice, AIDisease, Notification, InventoryItem, Rating, FollowUp
 from .forms import (
     CustomUserCreationForm, CustomAuthenticationForm, QueryForm, 
     AdviceForm, ProfileUpdateForm, AIDiagnosisForm, InventoryItemForm, RatingForm
@@ -121,6 +121,24 @@ class SignupView(CreateView):
         return response
 
 
+def expert_stats(user):
+    """
+    Figures shown on the expert dashboard, taken from the database.
+    """
+    now = timezone.now()
+    total = Query.objects.count()
+    answered = Query.objects.exclude(status='pending').count()
+    rating = Rating.objects.filter(advice__expert=user).aggregate(value=Avg('score'))['value']
+    mine = user.given_advice.all()
+    return {
+        'answered_percent': round(answered * 100 / total) if total else 0,
+        'farmer_rating': round(rating, 1) if rating else None,
+        'farmers_helped': mine.values('query__farmer').distinct().count(),
+        'this_month_advice': mine.filter(created_at__year=now.year, created_at__month=now.month).count(),
+        'pending_urgent_count': Query.objects.filter(status='pending', is_urgent=True).count(),
+    }
+
+
 class DashboardView(LoginRequiredMixin, TemplateView):
     """
     Main dashboard view for authenticated users.
@@ -169,6 +187,7 @@ class DashboardView(LoginRequiredMixin, TemplateView):
                 'pending_count': Query.objects.filter(status='pending').count(),
                 'my_advice_count': user.given_advice.count(),
                 'recent_advice': user.given_advice.all()[:5],
+                **expert_stats(user),
                 'unread_notifications': user.notifications.filter(is_read=False)[:5],
             })
         elif user.is_staff:
@@ -274,6 +293,26 @@ class QueryDetailView(LoginRequiredMixin, DetailView):
     template_name = 'query/query_detail.html'
     context_object_name = 'query'
     
+    def get_queryset(self):
+        user = self.request.user
+        if user.is_staff or user.is_expert:
+            return Query.objects.all()
+        return Query.objects.filter(farmer=user)
+    
+    def post(self, request, *args, **kwargs):
+        query = self.get_object()
+        text = request.POST.get('text', '').strip()[:1000]
+        if text and (request.user.is_expert or request.user == query.farmer):
+            FollowUp.objects.create(query=query, sender=request.user, text=text)
+            if request.user != query.farmer:
+                others = [query.farmer]
+            else:
+                others = {a.expert for a in query.advice_responses.all()}
+            for other in others:
+                create_notification(other, 'advice_received', 'New follow-up message',
+                                    f'New message on query: {query.title}')
+        return redirect(reverse('core:query_detail', args=[query.pk]) + '#chat')
+    
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         context['page_title'] = f'Query Details - {self.object.title[:30]}'
@@ -341,7 +380,7 @@ class PendingQueriesView(LoginRequiredMixin, UserPassesTestMixin, ListView):
         return self.request.user.is_expert
     
     def get_queryset(self):
-        return Query.objects.filter(status='pending').select_related('farmer')
+        return Query.objects.filter(status='pending').select_related('farmer').order_by('-is_urgent', '-created_at')
     
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
@@ -1559,6 +1598,27 @@ def expert_contacts(request):
 
     return render(request, 'core/expert_contacts.html',
                   {'experts': experts, 'page_title': 'Expert Contacts'})
+
+
+@login_required
+@require_http_methods(["POST"])
+def mark_urgent(request, query_id):
+    if not request.user.is_expert:
+        return JsonResponse({'success': False}, status=403)
+    query = get_object_or_404(Query, id=query_id)
+    query.is_urgent = True
+    query.save(update_fields=['is_urgent'])
+    return JsonResponse({'success': True})
+
+
+@login_required
+def schemes(request):
+    return render(request, 'core/schemes.html', {'page_title': 'Government Schemes'})
+
+
+@login_required
+def crop_calendar(request):
+    return render(request, 'core/crop_calendar.html', {'page_title': 'Crop Calendar'})
 
 
 def admin_user_report(request):

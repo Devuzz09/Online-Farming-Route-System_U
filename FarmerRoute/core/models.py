@@ -101,6 +101,7 @@ class Query(models.Model):
         default='pending',
         help_text='Current status of the query'
     )
+    is_urgent = models.BooleanField(default=False)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
     
@@ -374,3 +375,19 @@ class InventoryItem(models.Model):
     @property
     def is_low(self):
         return self.min_quantity > 0 and self.quantity <= self.min_quantity
+
+
+class FollowUp(models.Model):
+    """
+    Follow-up chat message between a farmer and experts on a query.
+    """
+    query = models.ForeignKey(Query, on_delete=models.CASCADE, related_name='followups')
+    sender = models.ForeignKey(User, on_delete=models.CASCADE, related_name='followups_sent')
+    text = models.TextField(max_length=1000)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ['created_at']
+
+    def __str__(self):
+        return f"{self.sender} on Query #{self.query_id}"

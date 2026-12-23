@@ -1,0 +1,20 @@
+<div id="chat" class="mt-8 bg-white rounded-lg shadow p-6">
+    <h2 class="font-heading font-semibold text-lg text-gray-900 mb-4">Follow-up Chat</h2>
+    <div class="space-y-3 mb-4">
+        {% for m in query.followups.all %}
+            <div class="p-3 rounded-lg {% if m.sender == user %}bg-green-100 ml-8{% else %}bg-gray-100 mr-8{% endif %}">
+                <p class="text-xs text-gray-500">{{ m.sender.get_full_name|default:m.sender.username }} &middot; {{ m.created_at|date:"M d, H:i" }}</p>
+                <p class="text-gray-800 whitespace-pre-line">{{ m.text }}</p>
+            </div>
+        {% empty %}
+            <p class="text-gray-500 text-sm">No follow-up messages yet.</p>
+        {% endfor %}
+    </div>
+    {% if user == query.farmer or user.is_expert %}
+    <form method="post" class="flex gap-2">
+        {% csrf_token %}
+        <input type="text" name="text" required maxlength="1000" placeholder="Type your message..." class="flex-1 px-3 py-2 border border-gray-300 rounded-md">
+        <button type="submit" class="bg-kisan-green text-white px-4 py-2 rounded-md">Send</button>
+    </form>
+    {% endif %}
+</div>

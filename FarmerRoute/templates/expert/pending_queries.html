@@ -225,19 +225,7 @@
                                 <button onclick="markAsUrgent({{ query.id }})" 
                                         class="bg-amber-500 text-white px-6 py-3 rounded-md font-semibold hover:bg-amber-600 transition duration-300">
                                     <i class="fas fa-exclamation mr-2"></i>
-                                    Mark Urgent
-                                </button>
-                                
-                                <button onclick="viewFarmerProfile({{ query.farmer.id }})" 
-                                        class="bg-blue-500 text-white px-6 py-3 rounded-md font-semibold hover:bg-blue-600 transition duration-300">
-                                    <i class="fas fa-user mr-2"></i>
-                                    View Profile
-                                </button>
-                                
-                                <button onclick="addToWatch({{ query.id }})" 
-                                        class="border border-gray-300 text-gray-700 px-6 py-3 rounded-md font-semibold hover:bg-gray-50 transition duration-300">
-                                    <i class="fas fa-bookmark mr-2"></i>
-                                    Watch
+                                    {% if query.is_urgent %}Marked Urgent{% else %}Mark Urgent{% endif %}
                                 </button>
                             </div>
                         </div>
@@ -343,30 +331,6 @@ function markAsUrgent(queryId) {
             }
         });
     }
-}
-
-function viewFarmerProfile(farmerId) {
-    // Open farmer profile in new window/tab
-    window.open(`/farmer/profile/${farmerId}/`, '_blank');
-}
-
-function addToWatch(queryId) {
-    // AJAX call to add to watch list
-    fetch(`/expert/watch/${queryId}/`, {
-        method: 'POST',
-        headers: {
-            'X-CSRFToken': document.querySelector('[name=csrfmiddlewaretoken]').value,
-            'Content-Type': 'application/json',
-        },
-    })
-    .then(response => response.json())
-    .then(data => {
-        if (data.success) {
-            alert('Added to your watch list');
-        } else {
-            alert('Error adding to watch list');
-        }
-    });
 }
 
 // Auto-refresh every 5 minutes to check for new queries

@@ -1,0 +1,30 @@
+<div class="mb-6 bg-green-50 rounded-lg p-4 flex flex-wrap items-center gap-2" id="voice-box">
+    <span class="font-medium text-gray-800"><i class="fas fa-microphone mr-1"></i>Speak instead of typing:</span>
+    <select id="voice-lang" class="px-2 py-1 border border-gray-300 rounded-md">
+        <option value="en-IN">English</option><option value="hi-IN">हिन्दी</option><option value="te-IN">తెలుగు</option><option value="ta-IN">தமிழ்</option>
+    </select>
+    <button type="button" data-voice="{{ form.title.id_for_label }}" class="bg-kisan-green text-white px-3 py-1 rounded-md">Speak title</button>
+    <button type="button" data-voice="{{ form.description.id_for_label }}" class="bg-kisan-green text-white px-3 py-1 rounded-md">Speak description</button>
+    <span id="voice-status" class="text-sm text-gray-600"></span>
+</div>
+<script>
+(function () {
+    const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    const status = document.getElementById('voice-status');
+    document.querySelectorAll('[data-voice]').forEach(function (button) {
+        button.addEventListener('click', function () {
+            if (!Recognition) { status.textContent = 'Voice input is not supported in this browser. Try Chrome.'; return; }
+            const rec = new Recognition();
+            rec.lang = document.getElementById('voice-lang').value;
+            rec.onstart = function () { status.textContent = 'Listening...'; };
+            rec.onresult = function (e) {
+                const box = document.getElementById(button.dataset.voice);
+                box.value = (box.value + ' ' + e.results[0][0].transcript).trim();
+            };
+            rec.onerror = function () { status.textContent = 'Could not hear you. Check microphone permission.'; };
+            rec.onend = function () { if (status.textContent === 'Listening...') status.textContent = ''; };
+            rec.start();
+        });
+    });
+})();
+</script>

@@ -111,6 +111,12 @@
                             <a href="{% url 'core:expert_contacts' %}" class="text-white hover:text-kisan-wheat px-2 py-2 rounded-md text-xs font-medium">
                                 <i class="fas fa-address-book mr-1"></i>Contacts
                             </a>
+                            <a href="{% url 'core:schemes' %}" class="text-white hover:text-kisan-wheat px-2 py-2 rounded-md text-xs font-medium">
+                                <i class="fas fa-landmark mr-1"></i>Schemes
+                            </a>
+                            <a href="{% url 'core:crop_calendar' %}" class="text-white hover:text-kisan-wheat px-2 py-2 rounded-md text-xs font-medium">
+                                <i class="fas fa-calendar-alt mr-1"></i>Crop Calendar
+                            </a>
                         {% elif user.is_expert %}
                             <a href="{% url 'core:pending_queries' %}" class="text-white hover:text-kisan-wheat px-2 py-2 rounded-md text-xs font-medium">
                                 <i class="fas fa-clock mr-1"></i>Pending
@@ -181,6 +187,12 @@
                         <a href="{% url 'core:expert_contacts' %}" class="text-white hover:text-kisan-wheat block px-3 py-2 rounded-md text-base font-medium">
                             <i class="fas fa-address-book mr-2"></i>Expert Contacts
                         </a>
+                            <a href="{% url 'core:schemes' %}" class="text-white hover:text-kisan-wheat block px-3 py-2 rounded-md text-base font-medium">
+                                <i class="fas fa-landmark mr-1"></i>Schemes
+                            </a>
+                            <a href="{% url 'core:crop_calendar' %}" class="text-white hover:text-kisan-wheat block px-3 py-2 rounded-md text-base font-medium">
+                                <i class="fas fa-calendar-alt mr-1"></i>Crop Calendar
+                            </a>
                     {% elif user.is_expert %}
                         <a href="{% url 'core:pending_queries' %}" class="text-white hover:text-kisan-wheat block px-3 py-2 rounded-md text-base font-medium">
                             <i class="fas fa-clock mr-2"></i>Pending Queries
@@ -327,5 +339,6 @@
     
     {% block extra_js %}{% endblock %}
     {% include "partials/chatbot.html" %}
+    {% include "partials/language.html" %}
 </body>
 </html>

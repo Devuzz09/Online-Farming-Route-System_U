@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="max-w-4xl mx-auto px-4 py-8">
+    <h1 class="font-heading font-bold text-3xl text-gray-900 mb-2">Crop Calendar</h1>
+    <p class="text-gray-600 mb-6">Dates are general estimates. Variety, soil and weather change them, so confirm with an expert.</p>
+    <div class="flex flex-wrap gap-3 mb-6">
+        <select id="crop" class="px-3 py-2 border border-gray-300 rounded-md"></select>
+        <input id="sown" type="date" class="px-3 py-2 border border-gray-300 rounded-md" aria-label="Sowing date">
+        <button id="show" class="bg-kisan-green text-white px-4 py-2 rounded-md">Show Calendar</button>
+        <button id="ics" class="bg-blue-600 text-white px-4 py-2 rounded-md hidden">Add Reminders to my Calendar</button>
+    </div>
+    <ul id="plan" class="space-y-3"></ul>
+</div>
+<script>
+(function () {
+    // approximate days from sowing to harvest
+    const crops = {Bajra: 85, Chilies: 180, Cotton: 170, Groundnut: 115, Maize: 105, 'Red Gram': 165, 'Rice (Paddy)': 130, Soybean: 100, Sugarcane: 360, Turmeric: 260};
+    const stages = [['Sowing', 0], ['Check germination', 0.08], ['First weeding and fertiliser', 0.2], ['Second fertiliser dose and pest check', 0.4], ['Flowering / growth check', 0.6], ['Stop heavy irrigation and prepare for harvest', 0.9], ['Harvest', 1]];
+    const crop = document.getElementById('crop'), sown = document.getElementById('sown');
+    const plan = document.getElementById('plan'), ics = document.getElementById('ics');
+    let items = [];
+    Object.keys(crops).forEach(function (n) { crop.add(new Option(n, n)); });
+
+    function show() {
+        if (!sown.value) return;
+        const p = sown.value.split('-').map(Number), today = new Date(); today.setHours(0, 0, 0, 0);
+        items = stages.map(function (s) { return [s[0], new Date(p[0], p[1] - 1, p[2] + Math.round(s[1] * crops[crop.value]))]; });
+        plan.textContent = '';
+        items.forEach(function (it) {
+            const left = Math.round((it[1] - today) / 86400000);
+            const li = document.createElement('li');
+            li.className = 'rounded-lg shadow p-4 ' + (left >= 0 && left <= 7 ? 'bg-yellow-100' : 'bg-white');
+            li.textContent = it[1].toDateString() + ' - ' + it[0] + (left >= 0 && left <= 7 ? (left === 0 ? ' (today)' : ' (in ' + left + ' days)') : '');
+            plan.appendChild(li);
+        });
+        ics.classList.remove('hidden');
+        try { localStorage.setItem('crop-plan-{{ user.id }}', JSON.stringify([crop.value, sown.value])); } catch (e) {}
+    }
+    document.getElementById('show').addEventListener('click', show);
+    ics.addEventListener('click', function () {
+        const day = function (d) { return d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0'); };
+        const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Kisan Mitra//EN'];
+        items.forEach(function (it, i) {
+            lines.push('BEGIN:VEVENT', 'UID:km-' + i + '-' + day(it[1]) + '@kisanmitra', 'DTSTAMP:' + day(new Date()) + 'T000000Z',
+                'DTSTART;VALUE=DATE:' + day(it[1]), 'SUMMARY:' + crop.value + ': ' + it[0],
+                'BEGIN:VALARM', 'TRIGGER:-P1D', 'ACTION:DISPLAY', 'DESCRIPTION:Farm reminder', 'END:VALARM', 'END:VEVENT');
+        });
+        lines.push('END:VCALENDAR');
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([lines.join('\r\n')], {type: 'text/calendar'}));
+        a.download = 'crop_reminders.ics';
+        a.click();
+    });
+    try {
+        const saved = JSON.parse(localStorage.getItem('crop-plan-{{ user.id }}'));
+        if (saved) { crop.value = saved[0]; sown.value = saved[1]; show(); }
+    } catch (e) {}
+})();
+</script>
+{% endblock %}

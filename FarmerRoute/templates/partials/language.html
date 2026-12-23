@@ -1,0 +1,26 @@
+<div style="position:fixed;left:16px;bottom:16px;z-index:60">
+    <select id="km-lang" aria-label="Language" style="padding:6px 10px;border-radius:8px;border:1px solid #228B22;background:#fff;color:#111">
+        <option value="-1">English</option><option value="0">हिन्दी</option><option value="1">తెలుగు</option><option value="2">தமிழ்</option>
+    </select>
+</div>
+<script>
+(function () {
+    const words = {"Dashboard": ["डैशबोर्ड", "డాష్‌బోర్డ్", "முகப்புப் பலகை"], "Krishi Salah": ["कृषि सलाह", "వ్యవసాయ సలహా", "விவசாய ஆலோசனை"], "Fasal Rakshak": ["फसल रक्षक", "పంట రక్షణ", "பயிர் பாதுகாப்பு"], "Mandi Bhav": ["मंडी भाव", "మార్కెట్ ధరలు", "சந்தை விலை"], "Stock": ["स्टॉक", "నిల్వ", "இருப்பு"], "Sawal": ["मेरे सवाल", "నా ప్రశ్నలు", "என் கேள்விகள்"], "Contacts": ["संपर्क", "సంప్రదింపులు", "தொடர்புகள்"], "Schemes": ["योजनाएँ", "పథకాలు", "திட்டங்கள்"], "Crop Calendar": ["फसल कैलेंडर", "పంట క్యాలెండర్", "பயிர் நாட்காட்டி"], "Pending": ["लंबित", "పెండింగ్", "நிலுவை"], "My Advice": ["मेरी सलाह", "నా సలహాలు", "என் ஆலோசனைகள்"], "Profile": ["प्रोफ़ाइल", "ప్రొఫైల్", "சுயவிவரம்"], "Logout": ["लॉग आउट", "లాగ్ అవుట్", "வெளியேறு"], "Ask Expert": ["विशेषज्ञ से पूछें", "నిపుణుడిని అడగండి", "நிபுணரிடம் கேளுங்கள்"], "Diagnose Now": ["रोग जाँचें", "వ్యాధిని పరీక్షించండి", "நோயைக் கண்டறி"], "View Prices": ["भाव देखें", "ధరలు చూడండి", "விலைகளைப் பார்"], "View Stock": ["स्टॉक देखें", "నిల్వ చూడండి", "இருப்பைப் பார்"], "Expert Contacts": ["विशेषज्ञ संपर्क", "నిపుణుల సంప్రదింపులు", "நிபுணர் தொடர்புகள்"]};
+    const nodes = [];
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) {
+        const node = walker.currentNode, text = node.nodeValue.trim();
+        if (Object.prototype.hasOwnProperty.call(words, text) && node.parentElement.closest('a, button')) nodes.push([node, node.nodeValue, text]);
+    }
+    const select = document.getElementById('km-lang');
+    function apply() {
+        nodes.forEach(function (n) {
+            const i = Number(select.value);
+            n[0].nodeValue = i < 0 ? n[1] : n[1].replace(n[2], words[n[2]][i]);
+        });
+    }
+    try { select.value = localStorage.getItem('km-lang') || '-1'; } catch (e) {}
+    select.addEventListener('change', function () { try { localStorage.setItem('km-lang', select.value); } catch (e) {} apply(); });
+    apply();
+})();
+</script>
